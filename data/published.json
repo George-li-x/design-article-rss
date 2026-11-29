@@ -2,6 +2,186 @@
   "retention_days": 180,
   "articles": [
     {
+      "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
+      "title": "与人工智能合作对我们有何影响",
+      "source": "UX Collective",
+      "language": "en",
+      "published_at": "2026-11-29T07:15:20.896208+00:00",
+      "source_date": "2026-11-28T11:48:55+00:00",
+      "full_text": false
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6501579.html",
+      "title": "AI创新项目在企业端怎么落地？——我理解的本体论",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-11-29T07:15:20.896259+00:00",
+      "source_date": "2026-11-29T02:28:16+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6502222.html",
+      "title": "DeepSeek Harness最夯玩法，让你做DIY Agent达人",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-11-29T07:15:20.896282+00:00",
+      "source_date": "2026-11-29T01:29:43+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@2305139/ui-ux-case-study-steam-mobile-redesign-99fe2a829be5?source=rss------product_design-5",
+      "title": "UI/UX 案例研究：Steam 移动设备重新设计",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-11-29T07:28:07.082436+00:00",
+      "source_date": "2026-11-28T23:39:01+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
+      "title": "The end of the interface is the beginning of design",
+      "source": "UX Collective",
+      "language": "en",
+      "published_at": "2026-11-29T07:28:45.280052+00:00",
+      "source_date": "2026-11-28T10:05:49+00:00",
+      "full_text": false
+    },
+    {
+      "url": "https://www.woshipm.com/evaluating/6502228.html",
+      "title": "实测 GLM-5.4：Loop Transformer 新架构首秀，750B 跑出了 3T 的推背感？",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-11-29T07:28:45.280098+00:00",
+      "source_date": "2026-11-29T06:29:45+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6502226.html",
+      "title": "海外惊现匿名模型，限时免费， 圈里已经玩疯了",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-11-29T07:28:45.280119+00:00",
+      "source_date": "2026-11-29T06:13:46+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/11/28/10-essential-compact-travel-gadgets-tools-that-wont-weigh-you-down-2/?utm_source=rss&utm_medium=rss&utm_campaign=10-essential-compact-travel-gadgets-tools-that-wont-weigh-you-down-2",
+      "title": "10 Essential Compact Travel Gadgets & Tools That Won’t Weigh You Down",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-11-29T07:32:35.156552+00:00",
+      "source_date": "2026-11-28T12:40:55+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@miniora.world/designing-for-doubt-why-ai-products-need-human-in-the-loop-interfaces-35189dfb35a9?source=rss------product_design-5",
+      "title": "Designing for Doubt: Why AI Products Need Human-in-the-Loop Interfaces",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-11-29T07:33:33.052556+00:00",
+      "source_date": "2026-11-29T06:35:59+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/11/28/this-dehumidifier-concept-keeps-its-carry-handle-flush-until-you-need-it/?utm_source=rss&utm_medium=rss&utm_campaign=this-dehumidifier-concept-keeps-its-carry-handle-flush-until-you-need-it",
+      "title": "This Dehumidifier Concept Keeps Its Carry Handle Flush Until You Need It",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-11-29T07:34:49.513230+00:00",
+      "source_date": "2026-11-28T23:30:49+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/11/28/wired-headphones-without-a-dangling-dongle-a-tiny-magsafe-mount/?utm_source=rss&utm_medium=rss&utm_campaign=wired-headphones-without-a-dangling-dongle-a-tiny-magsafe-mount",
+      "title": "Wired Headphones Without a Dangling Dongle: A Tiny MagSafe Mount",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-11-29T07:36:25.322311+00:00",
+      "source_date": "2026-11-28T18:20:24+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/11/28/the-apeer2-itx-case-puts-your-pc-where-the-monitor-stand-would-go/?utm_source=rss&utm_medium=rss&utm_campaign=the-apeer2-itx-case-puts-your-pc-where-the-monitor-stand-would-go",
+      "title": "The Apeer2 ITX Case Puts Your PC Where the Monitor Stand Would Go",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-11-29T07:38:01.175479+00:00",
+      "source_date": "2026-11-28T14:20:16+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6502328.html",
+      "title": "张一鸣的红果，把网易也逼急了！",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-11-29T07:38:01.175552+00:00",
+      "source_date": "2026-11-29T04:20:53+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/11/28/metmos-steel-sphere-looks-like-a-tiny-death-star-until-you-pull-it-apart/?utm_source=rss&utm_medium=rss&utm_campaign=metmos-steel-sphere-looks-like-a-tiny-death-star-until-you-pull-it-apart",
+      "title": "MetMo’s Steel Sphere Looks Like a Tiny Death Star Until You Pull It Apart",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-11-29T07:39:56.204462+00:00",
+      "source_date": "2026-11-29T02:45:09+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6502085.html",
+      "title": "AI短剧，正把游戏踹下吸金王座",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-11-29T07:39:56.204500+00:00",
+      "source_date": "2026-11-29T02:38:14+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/11/28/this-dj-controller-concept-snaps-together-one-control-at-a-time/?utm_source=rss&utm_medium=rss&utm_campaign=this-dj-controller-concept-snaps-together-one-control-at-a-time",
+      "title": "This DJ Controller Concept Snaps Together One Control at a Time",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-11-29T07:41:32.032402+00:00",
+      "source_date": "2026-11-28T20:15:06+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6502329.html",
+      "title": "小道消息！腾讯又偷偷做了个购物AI助手",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-11-29T07:41:32.032437+00:00",
+      "source_date": "2026-11-29T04:28:45+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/share/6502041.html",
+      "title": "告别投放与 BI 对不上账：产品经理如何推动 Adjust 买量归因落地？",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-11-29T07:41:32.032456+00:00",
+      "source_date": "2026-11-29T02:05:16+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@mohdbasit/jungle-basket-selling-a-slow-made-product-online-2e68fc3f429c?source=rss------product_design-5",
+      "title": "Jungle Basket: Selling a Slow-Made Product Online",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-11-29T07:43:26.976233+00:00",
+      "source_date": "2026-11-29T04:31:02+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.fastcompany.com/91574333/designing-for-the-edges-improves-the-center?utm_source=postup&utm_medium=email&utm_campaign=design&position=10&partner=newsletter&campaign_date=11292026",
+      "title": "Designing for the edges improves the center",
+      "source": "Fast Company Design",
+      "language": "en",
+      "published_at": "2026-11-29T07:44:05.544386+00:00",
+      "source_date": "2026-07-17T12:00:00+00:00",
+      "full_text": false
+    },
+    {
       "url": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
       "title": "Usability Testing 101",
       "source": "Nielsen Norman Group",
@@ -17819,186 +17999,6 @@
       "language": "en",
       "published_at": "2026-08-11T02:24:37.062343+00:00",
       "source_date": "2026-08-10T00:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1182486/v-plus-m-house-solange-calio-arquitetos",
-      "title": "V+M 住宅 / Solange Cálio Arquitetos",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-11T02:24:39.806272+00:00",
-      "source_date": "2026-08-10T14:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1182338/hain-vineyard-facilities-undjurekbruggen-plus-afea",
-      "title": "HAIN Vineyard Facilities / undjurekbrüggen + AFEA",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-11T02:24:40.620558+00:00",
-      "source_date": "2026-08-10T10:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1181400/she-ji-hui-bao-ru-he-yan-bian-wei-shi-shi-jue-ce-kong-jian",
-      "title": "设计汇报如何演变为实时决策空间",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-11T02:24:40.620599+00:00",
-      "source_date": "2026-08-11T06:45:00+00:00",
-      "full_text": false
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1182492/3dda-yin-sheng-tu-shi-dai-de-jiang-yi-shu-zi-gong-ju-neng-fou-su-zao-xin-xing-gong-jiang",
-      "title": "3D打印生土时代的匠艺：数字工具能否塑造新型工匠？",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-11T02:24:40.620627+00:00",
-      "source_date": "2026-08-11T04:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/split-level-timber-house-layered-interiors-japanese-forest-landscape-morimado-house-yosuke-tomiya/",
-      "title": "错层木屋围绕日本森林景观组织分层的内饰",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-10T02:30:50.422059+00:00",
-      "source_date": "2026-08-09T14:15:48+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/art/frank-kunert-miniature-worlds-bend-logic-familiar-architecture-photography/",
-      "title": "Frank Kunert 的微型世界打破了人们熟悉的建筑逻辑",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-10T02:30:51.339508+00:00",
-      "source_date": "2026-08-09T07:45:45+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6442920.html",
-      "title": "千问办公初体验：“三合一”更好用吗？",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-10T02:30:51.339557+00:00",
-      "source_date": "2026-08-09T06:46:14+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6442036.html",
-      "title": "AI的工具模式：产品设计的“三派”进化路线图",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-10T02:30:51.339590+00:00",
-      "source_date": "2026-08-10T01:04:02+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1181776/post-rotterdam-tower-oda-new-york",
-      "title": "POST 鹿特丹塔 / ODA 纽约",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-10T02:30:52.698849+00:00",
-      "source_date": "2026-08-09T11:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/evaluating/6443257.html",
-      "title": "从“不会写”到“为什么写”：格志日记面对的两道门槛",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-10T02:30:52.698904+00:00",
-      "source_date": "2026-08-10T01:53:15+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://uxdesign.cc/thinking-outside-the-box-2c2054ea6017?source=rss----138adf9c44c---4",
-      "title": "跳出框框思考（字面意思）",
-      "source": "UX Collective",
-      "language": "en",
-      "published_at": "2026-08-10T02:30:54.059385+00:00",
-      "source_date": "2026-08-09T18:25:26+00:00",
-      "full_text": false
-    },
-    {
-      "url": "https://medium.com/@junaidmaniyar/why-the-best-design-is-often-the-words-you-dont-notice-the-essentials-of-ux-writing-3e263c4532b0?source=rss------user_experience-5",
-      "title": "为什么最好的设计往往是你没有注意到的文字：用户体验写作的要点",
-      "source": "Medium · User Experience",
-      "language": "en",
-      "published_at": "2026-08-10T02:30:55.471320+00:00",
-      "source_date": "2026-08-09T12:16:11+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1182245/weekend-house-in-kramy-anna-koukolova-architekti",
-      "title": "克拉米周末别墅 / Anna Koukolová 建筑事务所",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-10T02:30:58.372829+00:00",
-      "source_date": "2026-08-07T15:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1182413/gong-yi-mei-zhu-yun-dong-ru-he-zhi-jin-reng-zai-su-zao-dang-dai-jian-zhu",
-      "title": "工艺美术运动如何至今仍在塑造当代建筑",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-10T02:30:58.372883+00:00",
-      "source_date": "2026-08-10T07:30:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6442620.html",
-      "title": "Agent产品怎样又智能又可靠",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-10T02:30:58.372917+00:00",
-      "source_date": "2026-08-10T00:54:18+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1182275/post-rotterdam-ta-lou-oda-new-york",
-      "title": "POST Rotterdam 塔楼 / ODA New York",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-10T02:30:58.481429+00:00",
-      "source_date": "2026-08-09T11:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1182418/casaviva-residence-shroffleon",
-      "title": "CASAVIVA 住宅 / SHROFFLEón",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-10T02:30:59.205790+00:00",
-      "source_date": "2026-08-09T21:00:00+00:00",
-      "full_text": false
-    },
-    {
-      "url": "https://www.archdaily.com/1181657/house-with-reflective-furniture-set-architects",
-      "title": "带反光家具的房子 / Set Architects",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-10T02:31:00.192675+00:00",
-      "source_date": "2026-08-08T06:00:00+00:00",
-      "full_text": false
-    },
-    {
-      "url": "https://medium.com/@Itsmekriiishna/15-ui-ux-websites-every-designer-should-bookmark-part-02-itsmekriiishna-44605edfdf83?source=rss------product_design-5",
-      "title": "每个设计师都应该收藏的 15 个 UI/UX 网站 — 第 02 部分 —ItsmeKriiishna",
-      "source": "Medium · Product Design",
-      "language": "en",
-      "published_at": "2026-08-09T02:26:39.804121+00:00",
-      "source_date": "2026-08-08T17:24:17+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/design/red-craft-collection-four-japanese-traditional-techniques-sculptural-domestic-objects-kenta-yoshizawa/",
-      "title": "红色工艺系列将四种日本传统技术重新改造为雕塑家居用品",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-09T02:26:41.224206+00:00",
-      "source_date": "2026-08-08T14:15:20+00:00",
       "full_text": true
     }
   ]
