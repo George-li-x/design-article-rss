@@ -2,6 +2,186 @@
   "retention_days": 180,
   "articles": [
     {
+      "url": "https://www.woshipm.com/ai/6502686.html",
+      "title": "我给 WorkBuddy 加了个浏览器 Skill，它开始自己上网干活了",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-11-30T08:03:43.954377+00:00",
+      "source_date": "2026-11-30T07:13:04+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/11/29/the-next-3d-printing-battle-may-be-won-before-the-printer-starts/?utm_source=rss&utm_medium=rss&utm_campaign=the-next-3d-printing-battle-may-be-won-before-the-printer-starts",
+      "title": "The Next 3D Printing Battle May Be Won Before the Printer Starts",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-11-30T08:05:38.043264+00:00",
+      "source_date": "2026-11-30T02:45:15+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/11/29/huaweis-new-business-tablet-is-thinner-than-an-ipad-air-and-packs-a-10100mah-battery/?utm_source=rss&utm_medium=rss&utm_campaign=huaweis-new-business-tablet-is-thinner-than-an-ipad-air-and-packs-a-10100mah-battery",
+      "title": "Huawei’s new business tablet is thinner than an iPad Air and Packs a 10,100mAh battery",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-11-30T08:07:14.403909+00:00",
+      "source_date": "2026-11-29T16:20:12+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/11/29/techdass-37000-turntable-floats-your-records-on-air-and-holds-them-down-with-a-vacuum/?utm_source=rss&utm_medium=rss&utm_campaign=techdass-37000-turntable-floats-your-records-on-air-and-holds-them-down-with-a-vacuum",
+      "title": "TechDAS’s $37,000 Turntable floats your records on air and holds them down with a vacuum",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-11-30T08:08:50.333428+00:00",
+      "source_date": "2026-11-29T20:15:52+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/11/29/australian-diyer-creates-a-road-legal-replica-of-tim-burtons-1989-batmobile/?utm_source=rss&utm_medium=rss&utm_campaign=australian-diyer-creates-a-road-legal-replica-of-tim-burtons-1989-batmobile",
+      "title": "Australian DIYer creates a road-legal replica of Tim Burton’s 1989 Batmobile",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-11-30T08:10:26.179056+00:00",
+      "source_date": "2026-11-29T18:20:15+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6502473.html",
+      "title": "【万字】半年人工喂出来的AI客服：从0到1打磨生产级RAG系统，越用越聪明",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-11-30T08:10:26.179109+00:00",
+      "source_date": "2026-11-30T03:31:24+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/11/29/the-renault-twingo-e-tech-is-the-sub-20000-ev-america-keeps-asking-for/?utm_source=rss&utm_medium=rss&utm_campaign=the-renault-twingo-e-tech-is-the-sub-20000-ev-america-keeps-asking-for",
+      "title": "The Renault Twingo E-Tech is the sub-$20,000 EV America keeps asking for",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-11-30T08:12:02.498546+00:00",
+      "source_date": "2026-11-29T21:45:06+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@sakwads/contract-a-map-from-one-api-change-to-everything-it-breaks-23a04607373e?source=rss------product_design-5",
+      "title": "Contract: a map from one API change to everything it breaks",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-11-30T08:14:16.440566+00:00",
+      "source_date": "2026-11-30T05:46:01+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6502532.html",
+      "title": "AI产品经理技能8：Agent 的四个记忆自动记录触发时机机制",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-11-30T08:14:16.440613+00:00",
+      "source_date": "2026-11-30T03:13:32+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/11/29/10-best-japanese-stationery-to-achieve-peak-productivity-ultimate-list-for-next-level-efficiency-2/?utm_source=rss&utm_medium=rss&utm_campaign=10-best-japanese-stationery-to-achieve-peak-productivity-ultimate-list-for-next-level-efficiency-2",
+      "title": "10 Best Japanese Stationery To Achieve Peak Productivity: Ultimate List For Next-Level Efficiency",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-11-30T08:18:07.286685+00:00",
+      "source_date": "2026-11-29T12:40:33+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@shubham.design/ai-makes-a-hundred-options-you-still-have-to-choose-one-b4fadae99ec3?source=rss------product_design-5",
+      "title": "AI makes a hundred options. You still have to choose one.",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-11-30T08:20:40.840306+00:00",
+      "source_date": "2026-11-30T07:01:03+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/11/29/a-clock-concept-quietly-marks-time-with-a-falling-band-of-light/?utm_source=rss&utm_medium=rss&utm_campaign=a-clock-concept-quietly-marks-time-with-a-falling-band-of-light",
+      "title": "A Clock Concept Quietly Marks Time With a Falling Band of Light",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-11-30T08:22:16.685133+00:00",
+      "source_date": "2026-11-29T23:30:40+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/pd/6502534.html",
+      "title": "零售信贷全生命周期风控拆解：贷前贷中基础管控与贷后精细化处置体系落地",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-11-30T08:22:16.685182+00:00",
+      "source_date": "2026-11-30T03:33:23+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/chuangye/6502718.html",
+      "title": "阿里前高管做了个 AI 采购团队，让海外小商家直接向中国工厂进货",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-11-30T08:22:16.685218+00:00",
+      "source_date": "2026-11-30T07:15:07+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6502591.html",
+      "title": "Claude被指蓄意破坏AI研究",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-11-30T08:22:16.685245+00:00",
+      "source_date": "2026-11-30T03:18:44+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6502488.html",
+      "title": "当大模型开始付费抓取：内容站点的 AI 训练授权商业模式拆解",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-11-30T08:22:16.685273+00:00",
+      "source_date": "2026-11-30T02:59:36+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/11/29/top-10-space-saving-tech-solutions-gadgets-for-tiny-desks-small-offices-2/?utm_source=rss&utm_medium=rss&utm_campaign=top-10-space-saving-tech-solutions-gadgets-for-tiny-desks-small-offices-2",
+      "title": "Top 10 Space-Saving Tech Solutions & Gadgets For Tiny Desks & Small Offices",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-11-30T08:26:07.007216+00:00",
+      "source_date": "2026-11-30T00:30:19+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6502535.html",
+      "title": "别浪费谷歌送的免费算力，Google Colab实测",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-11-30T08:26:07.007268+00:00",
+      "source_date": "2026-11-30T03:16:58+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
+      "source": "The Verge Design",
+      "language": "en",
+      "published_at": "2026-11-30T08:27:04.562832+00:00",
+      "source_date": "2026-11-29T21:54:06+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.fastcompany.com/91574333/designing-for-the-edges-improves-the-center?utm_source=postup&utm_medium=email&utm_campaign=design&position=10&partner=newsletter&campaign_date=11302026",
+      "title": "Designing for the edges improves the center",
+      "source": "Fast Company Design",
+      "language": "en",
+      "published_at": "2026-11-30T08:27:42.852006+00:00",
+      "source_date": "2026-07-17T12:00:00+00:00",
+      "full_text": false
+    },
+    {
       "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
       "title": "与人工智能合作对我们有何影响",
       "source": "UX Collective",
@@ -17819,186 +17999,6 @@
       "language": "zh",
       "published_at": "2026-08-12T02:41:51.015875+00:00",
       "source_date": "2026-08-12T01:48:44+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://uxdesign.cc/what-star-wars-got-right-about-ai-6404ae7c2e62?source=rss----138adf9c44c---4",
-      "title": "《星球大战》关于人工智能的正确说法是什么",
-      "source": "UX Collective",
-      "language": "en",
-      "published_at": "2026-08-12T02:41:52.482575+00:00",
-      "source_date": "2026-08-11T21:06:50+00:00",
-      "full_text": false
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1183117/qiu-ling-zhi-shang-de-zhu-zhai-diogo-aguiar-studio",
-      "title": "丘陵之上的住宅 / Diogo Aguiar Studio",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-12T02:41:52.482621+00:00",
-      "source_date": "2026-08-11T17:00:00+00:00",
-      "full_text": false
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1183120/zhong-su-ri-chang-wu-jian-yu-gong-ye-sheng-chan-amass-de-zuo-pin",
-      "title": "重塑日常物件与工业生产：Amass 的作品",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-12T02:41:52.482648+00:00",
-      "source_date": "2026-08-12T04:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1183101/tai-ni-daka-zai-sheng-zi-yuan-hui-shou-zhong-xin-rrrc-kpf",
-      "title": "台泥 DAKA 再生资源回收中心（RRRC） / KPF",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-12T02:41:52.482697+00:00",
-      "source_date": "2026-08-11T12:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/design/discarded-synthetic-textiles-porous-structural-material-heat-fusion-fast-fashion-architecture-taylor-leung/",
-      "title": "废弃的合成纺织品通过热熔合变成多孔结构材料",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-11T02:24:16.597455+00:00",
-      "source_date": "2026-08-10T14:15:17+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/recessed-roof-house-bangkok-living-planted-courtyard-anonym-studio-bhoon/",
-      "title": "曼谷中心的凹式屋顶房屋居住在种植庭院周围",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-11T02:24:18.381926+00:00",
-      "source_date": "2026-08-10T21:55:06+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/design/what-we-learned-play/",
-      "title": "我们学到了什么：玩",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-11T02:24:20.333427+00:00",
-      "source_date": "2026-08-10T08:51:27+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/art/recycled-paper-composite-sculptural-vessels-volcanic-rocks-fragment-donatas-zukauskas/",
-      "title": "再生纸复合材料形成雕塑容器，让人想起火山岩",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-11T02:24:21.111757+00:00",
-      "source_date": "2026-08-10T19:10:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/lumion-pro-architectural-concepts/",
-      "title": "从像素到规划审批：lumion pro 如何实现未建成的建筑",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-11T02:24:21.928548+00:00",
-      "source_date": "2026-08-10T07:00:58+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6443744.html",
-      "title": "当Agent成为产品的新用户：AI产品经理该如何设计AX？",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-11T02:24:21.928593+00:00",
-      "source_date": "2026-08-11T01:32:39+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/technology/sharp-kayak-aluminum-sheet-unsinkable-hull-cork-seat/",
-      "title": "锋利的皮划艇将铝板折叠成带有软木座椅的不沉船体",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-11T02:24:22.697323+00:00",
-      "source_date": "2026-08-10T11:50:37+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://medium.com/@cahyadi_aditya/communicate-deliberately-like-a-diplomat-aligning-allies-in-a-high-stakes-room-7c6020ef417c?source=rss------product_design-5",
-      "title": "深思熟虑地沟通：像外交官一样在高风险的房间里协调盟友",
-      "source": "Medium · Product Design",
-      "language": "en",
-      "published_at": "2026-08-11T02:24:29.194729+00:00",
-      "source_date": "2026-08-11T02:19:47+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/gxn-toronto-construction-leftovers-pop-up-public-space/",
-      "title": "gxn 和 ha/f 将多伦多的建筑剩余物堆放在弹出式公共空间中",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-11T02:24:29.833865+00:00",
-      "source_date": "2026-08-10T11:50:45+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6444079.html",
-      "title": "从 ChatGPT 到 Agent：AI 每半年换一次牌桌，我们靠什么不掉队？",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-11T02:24:29.833913+00:00",
-      "source_date": "2026-08-11T02:06:04+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/saintofathens-byzantine-iconography-black-white-frescoes-mykonos-kalesma-chapel/",
-      "title": "雅典圣徒在米科诺斯岛用黑白壁画重新构想拜占庭图像",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-11T02:24:32.177439+00:00",
-      "source_date": "2026-08-10T06:15:22+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://uxdesign.cc/bottle-your-judgment-chat-is-the-wrong-ui-design-md-2484e8d870af?source=rss----138adf9c44c---4",
-      "title": "限制你的判断，聊天是错误的 UI，Design.md",
-      "source": "UX Collective",
-      "language": "en",
-      "published_at": "2026-08-11T02:24:34.972647+00:00",
-      "source_date": "2026-08-10T11:11:29+00:00",
-      "full_text": false
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6443822.html",
-      "title": "宠物医疗AI真正的产品，不是“医生”，而是“分诊台”",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-11T02:24:34.972694+00:00",
-      "source_date": "2026-08-11T01:22:03+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1182469/call-for-application",
-      "title": "致电申请",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-11T02:24:35.748085+00:00",
-      "source_date": "2026-08-10T09:05:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6443282.html",
-      "title": "AI 都会写 PRD 了，我为什么还要专门做一款 Skill？",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-11T02:24:35.748129+00:00",
-      "source_date": "2026-08-10T07:15:02+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1041835/banshan1994-commune-office-canopy-of-architecture",
-      "title": "BANSHAN1994 公社/办公室建筑雨棚",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-11T02:24:37.062343+00:00",
-      "source_date": "2026-08-10T00:00:00+00:00",
       "full_text": true
     }
   ]
