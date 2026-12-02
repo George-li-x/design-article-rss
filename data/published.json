@@ -2,6 +2,186 @@
   "retention_days": 180,
   "articles": [
     {
+      "url": "https://www.yankodesign.com/2026/12/01/this-tiny-13-tooth-wearable-lets-you-talk-to-ai-without-making-a-sound/?utm_source=rss&utm_medium=rss&utm_campaign=this-tiny-13-tooth-wearable-lets-you-talk-to-ai-without-making-a-sound",
+      "title": "这款售价 13 美元的小型牙齿可穿戴设备让您无需发出声音即可与人工智能对话",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-02T21:37:03.063208+00:00",
+      "source_date": "2026-12-02T01:30:47+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/share/6504333.html",
+      "title": "做一款鸿蒙版笔记应用：flomo 如何从功能补齐走到抢先试水",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-02T21:37:03.063255+00:00",
+      "source_date": "2026-12-02T11:11:43+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/02/a-hidden-heart-tracker-in-a-3d-printed-bracelet-concept/?utm_source=rss&utm_medium=rss&utm_campaign=a-hidden-heart-tracker-in-a-3d-printed-bracelet-concept",
+      "title": "3D 打印手环概念中的隐藏心脏追踪器",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-02T21:38:38.066461+00:00",
+      "source_date": "2026-12-02T10:15:40+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6504063.html",
+      "title": "Gemini 4 Neon 和 Step 5 是今年最大的黑马了",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-02T21:38:38.066519+00:00",
+      "source_date": "2026-12-02T07:23:35+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://uxdesign.cc/youre-living-in-a-networking-event-that-never-ends-66f3d4f9d1bb?source=rss----138adf9c44c---4",
+      "title": "你生活在一场永无止境的社交活动中",
+      "source": "UX Collective",
+      "language": "en",
+      "published_at": "2026-12-02T21:39:16.351902+00:00",
+      "source_date": "2026-12-01T22:49:37+00:00",
+      "full_text": false
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6504067.html",
+      "title": "WorkBuddy上线「插件」，可定制你的WorkBuddy",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-02T21:39:16.351954+00:00",
+      "source_date": "2026-12-02T07:31:22+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/02/the-5-best-gadgets-every-tech-savvy-digital-nomad-is-quietly-packing-right-now/?utm_source=rss&utm_medium=rss&utm_campaign=the-5-best-gadgets-every-tech-savvy-digital-nomad-is-quietly-packing-right-now",
+      "title": "每个精通技术的数字游民现在都在悄悄打包的 5 款最佳小工具",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-02T21:41:30.638151+00:00",
+      "source_date": "2026-12-02T12:40:53+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6504258.html",
+      "title": "Claude 被封，Step 5 救场！做图写代码真有点夯",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-02T21:41:30.638200+00:00",
+      "source_date": "2026-12-02T09:51:52+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/share/6504020.html",
+      "title": "东南亚怎么付？看完六个国家，再看印尼支付。",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-02T21:41:30.638230+00:00",
+      "source_date": "2026-12-02T08:19:08+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/02/how-iron-mans-repulsor-beams-work-explained-part-by-part/?utm_source=rss&utm_medium=rss&utm_campaign=how-iron-mans-repulsor-beams-work-explained-part-by-part",
+      "title": "钢铁侠的斥力光束如何工作，逐部分解释",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-02T21:43:06.161801+00:00",
+      "source_date": "2026-12-02T19:20:27+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/02/gamercard-compute-gets-a-rocker-d-pad-without-bulking-up/?utm_source=rss&utm_medium=rss&utm_campaign=gamercard-compute-gets-a-rocker-d-pad-without-bulking-up",
+      "title": "GamerCard Compute 拥有摇杆 D-Pad，无需增加体积",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-02T21:44:42.120314+00:00",
+      "source_date": "2026-12-02T09:15:59+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6504350.html",
+      "title": "张一鸣，用豆包重启100亿收购的元宇宙？",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-02T21:44:42.120416+00:00",
+      "source_date": "2026-12-02T11:12:50+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/chuangye/6504081.html",
+      "title": "曾经给韩寒写剧本，如今用 AI 做编剧软件，这个中国团队月收入突破5万美元",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-02T21:44:42.120468+00:00",
+      "source_date": "2026-12-02T07:30:51+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6504202.html",
+      "title": "AI Coding开始改造软件生产方式",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-02T21:44:42.120499+00:00",
+      "source_date": "2026-12-02T09:48:28+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/02/this-wooden-bag-stand-gives-your-tote-a-hook-that-travels/?utm_source=rss&utm_medium=rss&utm_campaign=this-wooden-bag-stand-gives-your-tote-a-hook-that-travels",
+      "title": "这款木包架为您的手提包提供了一个可移动的挂钩",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-02T21:46:17.711115+00:00",
+      "source_date": "2026-12-02T17:20:26+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/02/viwoods-aipaper-go-gives-mind-maps-room-to-grow/?utm_source=rss&utm_medium=rss&utm_campaign=viwoods-aipaper-go-gives-mind-maps-room-to-grow",
+      "title": "Viwoods 的 AiPaper Go 为思维导图提供了发展空间",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-02T21:47:53.978834+00:00",
+      "source_date": "2026-12-02T15:20:17+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/02/margin-is-a-writing-device-concept-that-makes-ai-wait-to-be-asked/?utm_source=rss&utm_medium=rss&utm_campaign=margin-is-a-writing-device-concept-that-makes-ai-wait-to-be-asked",
+      "title": "Margin是一种书写设备概念，让AI等待被问到",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-02T21:49:29.444854+00:00",
+      "source_date": "2026-12-02T14:20:18+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/02/gpd-win-mini-ultra-takes-typing-off-the-touchscreen/?utm_source=rss&utm_medium=rss&utm_campaign=gpd-win-mini-ultra-takes-typing-off-the-touchscreen",
+      "title": "GPD WIN Mini Ultra 实现触摸屏打字",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-02T21:51:05.774310+00:00",
+      "source_date": "2026-12-02T11:07:14+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@tviit/on-the-right-level-of-polish-15aae4011ef7?source=rss------product_design-5",
+      "title": "波兰语的正确水平",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-12-02T21:51:43.978619+00:00",
+      "source_date": "2026-12-02T19:10:19+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@tviit/on-the-right-level-of-polish-15aae4011ef7?source=rss------design-5",
+      "title": "波兰语的正确水平",
+      "source": "Medium · Design",
+      "language": "en",
+      "published_at": "2026-12-02T21:52:21.744490+00:00",
+      "source_date": "2026-12-02T19:10:19+00:00",
+      "full_text": true
+    },
+    {
       "url": "https://medium.com/@mohdbasit/fraction-l-making-senior-talent-affordable-for-growing-companies-b763405ab919?source=rss------product_design-5",
       "title": "L部分：让成长型公司负担得起高级人才",
       "source": "Medium · Product Design",
@@ -17819,186 +17999,6 @@
       "language": "en",
       "published_at": "2026-08-14T02:42:13.054891+00:00",
       "source_date": "2026-08-13T18:10:41+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/technology/jaguar-reveals-type-01-interior-spine-travertine-tones/",
-      "title": "捷豹展示 01 型内饰，采用全长“脊柱”和石灰华色调",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-14T02:42:14.205035+00:00",
-      "source_date": "2026-08-13T18:09:02+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/island-records-and-emi-turn-their-kings-cross-headquarters-into-a-spatial-mixtape/",
-      "title": "island Records 和 EMI 将他们的 King's Cross 总部变成了空间混音带",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-14T02:42:15.587532+00:00",
-      "source_date": "2026-08-13T07:20:27+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://uxdesign.cc/rethinking-design-leadership-with-swarms-and-flocks-9298db8c59d2?source=rss----138adf9c44c---4",
-      "title": "重新思考群体和群体的设计领导力",
-      "source": "UX Collective",
-      "language": "en",
-      "published_at": "2026-08-14T02:42:17.447372+00:00",
-      "source_date": "2026-08-13T22:18:13+00:00",
-      "full_text": false
-    },
-    {
-      "url": "https://www.woshipm.com/share/6446559.html",
-      "title": "AI 时代 Vibe Design 必备的 50 种 UI 风格名词！",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-14T02:42:17.447419+00:00",
-      "source_date": "2026-08-13T12:46:09+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/share/6446651.html",
-      "title": "工具类APP的用户增长与商业化逻辑：用户获取",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-14T02:42:17.447437+00:00",
-      "source_date": "2026-08-14T01:24:36+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6446641.html",
-      "title": "从0到1带你速通DeepSeek Harness。",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-14T02:42:17.447455+00:00",
-      "source_date": "2026-08-14T01:23:44+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1183129/tianfu-fusion-technology-research-center-swip-csadi",
-      "title": "天府聚变技术研究中心 - SWIP / CSWADI",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-14T02:42:19.427607+00:00",
-      "source_date": "2026-08-13T00:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1183296/sjc-zhu-zhai-felipe-hess-arquitetos",
-      "title": "SJC 住宅 / Felipe Hess Arquitetos",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-14T02:42:20.639622+00:00",
-      "source_date": "2026-08-13T17:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1183226/ge-lun-bi-ya-di-zhen-bao-dao-yu-liang-zuo-quan-xin-guo-ji-she-ji-ta-lou-ben-zhou-hui-gu",
-      "title": "哥伦比亚地震报道与两座全新国际设计塔楼：本周回顾",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-14T02:42:20.639658+00:00",
-      "source_date": "2026-08-13T05:30:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1183275/brunnengasse-er-tong-zhi-jia-bernardo-bader-architekten",
-      "title": "Brunnengasse 儿童之家 / Bernardo Bader Architekten",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-14T02:42:20.639676+00:00",
-      "source_date": "2026-08-14T06:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6445421.html",
-      "title": "大家明明都在用AI，为什么公司一推动AI提效，就没人愿意配合？",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-13T02:43:44.608137+00:00",
-      "source_date": "2026-08-13T01:11:26+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/shifted-roofs-reflected-light-old-new-homes-suburban-tokyo-slur-house-yohei-ikai-icai-architects/",
-      "title": "shifted roofs and reflected light connect old and new homes in suburban tokyo",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-13T02:43:46.517511+00:00",
-      "source_date": "2026-08-12T15:15:28+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/light-voids-reclaimed-stone-houses-community-space-china-shiji-commons-studiotiltedcircle/",
-      "title": "light and voids recast reclaimed stone houses as community space in china",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-13T02:43:48.077459+00:00",
-      "source_date": "2026-08-12T06:10:02+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://medium.com/@raos83421/designing-a-mobile-train-booking-interface-using-jakobs-hick-s-and-miller-s-laws-5853a325a8ef?source=rss------user_experience-5",
-      "title": "Designing a Mobile Train-Booking Interface Using Jakob’s, Hick’s, and Miller’s Laws",
-      "source": "Medium · User Experience",
-      "language": "en",
-      "published_at": "2026-08-13T02:43:53.744351+00:00",
-      "source_date": "2026-08-12T17:49:50+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/design/forestier-solis-pendant-jette-scheib-hand-woven-raphia/",
-      "title": "forestier’s solis pendants by jette scheib radiate a soft glow with hand-woven raphia",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-13T02:43:56.972061+00:00",
-      "source_date": "2026-08-12T10:00:39+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1183143/prototype-architectural-battery-turns-public-space-into-urban-energy-storage-in-ontario-canada",
-      "title": "Prototype Architectural Battery Turns Public Space Into Urban Energy Storage in Ontario, Canada",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-13T02:44:00.046698+00:00",
-      "source_date": "2026-08-12T05:30:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1182271/reworking-everyday-objects-and-industrial-production-the-work-of-amass",
-      "title": "Reworking Everyday Objects and Industrial Production: The Work of Amass",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-13T02:44:03.753744+00:00",
-      "source_date": "2026-08-12T04:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6445703.html",
-      "title": "《AI比人凶》读后，我从焦虑到清醒的答案",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-13T02:44:03.753792+00:00",
-      "source_date": "2026-08-12T11:01:36+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/hanghar-hierarchical-house-to-stop-telling-us-how-to-live/",
-      "title": "HANGHAR wants hierarchical homes to stop telling us how to live",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-13T02:44:04.765985+00:00",
-      "source_date": "2026-08-12T09:03:24+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6445745.html",
-      "title": "3万字长文带你WorkBuddy 从入门到精通",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-13T02:44:04.766067+00:00",
-      "source_date": "2026-08-12T11:26:20+00:00",
       "full_text": true
     }
   ]
