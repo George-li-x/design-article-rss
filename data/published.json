@@ -2,6 +2,186 @@
   "retention_days": 180,
   "articles": [
     {
+      "url": "https://www.yankodesign.com/2026/12/03/mschfs-plastic-lawn-chair-refuses-to-sit-still/?utm_source=rss&utm_medium=rss&utm_campaign=mschfs-plastic-lawn-chair-refuses-to-sit-still",
+      "title": "MSCHF’s Plastic Lawn Chair Refuses to Sit Still",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-04T01:01:42.820918+00:00",
+      "source_date": "2026-12-03T22:30:51+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb?source=rss----138adf9c44c---4",
+      "title": "The designer you can’t afford to cut",
+      "source": "UX Collective",
+      "language": "en",
+      "published_at": "2026-12-04T01:02:21.298223+00:00",
+      "source_date": "2026-12-02T22:16:37+00:00",
+      "full_text": false
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/03/a-zipper-dims-these-wool-lamps-without-an-app/?utm_source=rss&utm_medium=rss&utm_campaign=a-zipper-dims-these-wool-lamps-without-an-app",
+      "title": "A Zipper Dims These Wool Lamps Without an App",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-04T01:03:38.771928+00:00",
+      "source_date": "2026-12-03T09:15:46+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6504945.html",
+      "title": "腾讯新产品「爱造」上线，一个游戏创作Agent，实测夯爆",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-04T01:03:38.771969+00:00",
+      "source_date": "2026-12-03T08:51:32+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6504803.html",
+      "title": "一个电商AI助手的交互推导：为什么大福不是导购，是聊天搭子",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-04T01:03:38.771988+00:00",
+      "source_date": "2026-12-03T08:57:58+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/03/ancient-chinese-opera-masks-get-a-playful-makeover-as-colorful-sliding-puzzles-for-kids/?utm_source=rss&utm_medium=rss&utm_campaign=ancient-chinese-opera-masks-get-a-playful-makeover-as-colorful-sliding-puzzles-for-kids",
+      "title": "Ancient Chinese Opera Masks Get a Playful Makeover as Colorful Sliding Puzzles for Kids",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-04T01:05:14.364397+00:00",
+      "source_date": "2026-12-03T23:30:29+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6505164.html",
+      "title": "Cursor永久下线，马斯克集成到Grok Build，智能体窗口提速3倍",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-04T01:05:14.364436+00:00",
+      "source_date": "2026-12-04T00:46:28+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6505156.html",
+      "title": "实测纳米Work，自动帮我剪视频，用完离不开了",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-04T01:05:14.364454+00:00",
+      "source_date": "2026-12-04T00:46:56+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/03/5-best-edc-designs-of-december-2026/?utm_source=rss&utm_medium=rss&utm_campaign=5-best-edc-designs-of-december-2026",
+      "title": "5 Best EDC Designs of December 2026",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-04T01:07:29.481557+00:00",
+      "source_date": "2026-12-03T12:40:32+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@ut.designer/the-next-user-of-your-product-may-be-an-ai-agent-fec0cbf3eecf?source=rss------product_design-5",
+      "title": "The next user of your product may be an AI agent",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-12-04T01:08:27.119584+00:00",
+      "source_date": "2026-12-03T21:14:25+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@shreyashx9/netflix-shop-app-bringing-official-merchandise-into-the-netflix-app-case-study-626cac183c89?source=rss------product_design-5",
+      "title": "Netflix Shop App : Bringing Official Merchandise Into the Netflix App (Case Study)",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-12-04T01:13:15.847137+00:00",
+      "source_date": "2026-12-03T19:22:33+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/03/motorola-signature-27-review-a-flagship-comeback-with-a-style-of-its-own/?utm_source=rss&utm_medium=rss&utm_campaign=motorola-signature-27-review-a-flagship-comeback-with-a-style-of-its-own",
+      "title": "Motorola Signature 27 Review: A Flagship Comeback with a Style of Its Own",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-04T01:18:43.039804+00:00",
+      "source_date": "2026-12-03T14:00:31+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@valdesigneer/how-to-choose-a-design-studio-for-an-ai-product-53933be1fe3b?source=rss------product_design-5",
+      "title": "How to Choose a Design Studio for an AI Product",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-12-04T01:19:59.847497+00:00",
+      "source_date": "2026-12-03T22:29:19+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@valdesigneer/how-to-choose-a-design-studio-for-an-ai-product-53933be1fe3b?source=rss------user_experience-5",
+      "title": "How to Choose a Design Studio for an AI Product",
+      "source": "Medium · User Experience",
+      "language": "en",
+      "published_at": "2026-12-04T01:21:16.999655+00:00",
+      "source_date": "2026-12-03T22:29:19+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6504994.html",
+      "title": "在千问办公里用TapNow，一口气跑完300美金的带货AI短剧",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-04T01:21:16.999688+00:00",
+      "source_date": "2026-12-03T09:01:54+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6504958.html",
+      "title": "剪映与即梦入局：豆包工作正在构建AI时代的“操作系统”？",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-04T01:21:16.999705+00:00",
+      "source_date": "2026-12-03T08:57:42+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/pd/6504796.html",
+      "title": "零售信贷金额与息费底层拆解：贷记贷款双模型计息规则及逾期账务落地规范",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-04T01:21:16.999752+00:00",
+      "source_date": "2026-12-03T08:57:32+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/03/a-designer-put-his-dream-car-in-cyberpunk-2077-and-now-you-can-drive-it-too/?utm_source=rss&utm_medium=rss&utm_campaign=a-designer-put-his-dream-car-in-cyberpunk-2077-and-now-you-can-drive-it-too",
+      "title": "A designer put his dream car in Cyberpunk 2077, and now you can drive it too",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-04T01:22:53.326392+00:00",
+      "source_date": "2026-12-03T19:20:08+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/03/unoscra-turns-an-old-camera-lens-into-a-live-viewfinder/?utm_source=rss&utm_medium=rss&utm_campaign=unoscra-turns-an-old-camera-lens-into-a-live-viewfinder",
+      "title": "UNOSCRA Turns an Old Camera Lens Into a Live Viewfinder",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-04T01:24:29.344502+00:00",
+      "source_date": "2026-12-03T18:20:32+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6504886.html",
+      "title": "传统短剧严审入冬，网易抖音却砸 30 万抢收互动剧！用 Yoroll 花几千块改旧片，先赢一半",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-04T01:24:29.344537+00:00",
+      "source_date": "2026-12-03T08:49:25+00:00",
+      "full_text": true
+    },
+    {
       "url": "https://www.yankodesign.com/2026/12/01/this-tiny-13-tooth-wearable-lets-you-talk-to-ai-without-making-a-sound/?utm_source=rss&utm_medium=rss&utm_campaign=this-tiny-13-tooth-wearable-lets-you-talk-to-ai-without-making-a-sound",
       "title": "这款售价 13 美元的小型牙齿可穿戴设备让您无需发出声音即可与人工智能对话",
       "source": "Yanko Design",
@@ -17819,186 +17999,6 @@
       "language": "zh",
       "published_at": "2026-08-16T01:56:01.782785+00:00",
       "source_date": "2026-08-15T07:12:19+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1183351/castelo-zhi-jia-goncalo-gracio",
-      "title": "Castelo之家 / Gonçalo Grácio",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-16T01:56:02.680924+00:00",
-      "source_date": "2026-08-15T13:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1183393/livraria-da-vila-artes-architects-office",
-      "title": "Vila Artes 书店 / 建筑师事务所",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-16T01:56:02.865853+00:00",
-      "source_date": "2026-08-14T17:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/casa-malaparte-sheats-goldstein-residence-homes-movie-stars/",
-      "title": "从 casa malaparte 到 sheats-goldstein 住宅，这些住宅成为了电影明星",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-15T01:47:53.289352+00:00",
-      "source_date": "2026-08-14T10:05:50+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/technology/torras-ostand-q3-air-pro-airbag-mobile-protection/",
-      "title": "TORRAS ostand q3 Air Pro 嵌入最新安全气囊技术，重新定义移动保护",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-15T01:47:55.662905+00:00",
-      "source_date": "2026-08-14T10:00:16+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/design/single-sheet-folded-steel-z-shaped-table-lamp-cobre-estudio/",
-      "title": "单片折叠钢片雕刻成 Z 形台灯",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-15T01:47:56.598314+00:00",
-      "source_date": "2026-08-14T20:35:39+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/art/tablet-shaped-pillows-48-hours-sleeplessness-tactile-installation-pillow-hommes-hom-sitta-chandarawong/",
-      "title": "平板电脑形状的枕头将 48 小时的失眠变成了触觉装置",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-15T01:47:58.369146+00:00",
-      "source_date": "2026-08-14T06:15:10+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/960854/applying-exposed-cork-in-interior-architecture",
-      "title": "在室内建筑中应用裸露软木",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-15T01:48:00.274233+00:00",
-      "source_date": "2026-08-14T07:30:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6447090.html",
-      "title": "用DeepSeek Harness两小时做出一个macOS应用后，我看到了它的野心",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-15T01:48:00.274282+00:00",
-      "source_date": "2026-08-14T07:46:50+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1182129/industrialized-steel-construction-lessons-from-a-naval-foundry-in-thailand",
-      "title": "工业化钢结构：泰国海军铸造厂的经验教训",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-15T01:48:05.667350+00:00",
-      "source_date": "2026-08-14T06:45:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/share/6447431.html",
-      "title": "我扒了 DeepSeek Harness 219 个包，真有价值的是插件内核，附插件推荐",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-15T01:48:05.667395+00:00",
-      "source_date": "2026-08-14T15:17:31+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/share/6447430.html",
-      "title": "DeepSeek Harness 安装，初体验，没有惊喜。",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-15T01:48:05.667416+00:00",
-      "source_date": "2026-08-14T15:16:22+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/share/6446682.html",
-      "title": "工具类APP冷启动困境与破局方法论：在有限预算下同步完成定位、画像、用户增长",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-15T01:48:05.667436+00:00",
-      "source_date": "2026-08-14T06:40:26+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/technology/preview-aston-martin-valen-monterey-car-week-2026-the-quail/",
-      "title": "干涉油漆、车身和材料形状有限的阿斯顿·马丁·瓦伦",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-15T01:48:07.976602+00:00",
-      "source_date": "2026-08-14T16:00:11+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1183260/the-tale-of-bricks-house-earthscape-studio",
-      "title": "砖房的故事 / Earthscape Studio",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-15T01:48:09.712573+00:00",
-      "source_date": "2026-08-14T03:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1183335/yin-le-yu-jian-zhu-de-he-xie-ou-zhou-ge-ju-yuan-yu-yin-le-ting-1672-2022",
-      "title": "音乐与建筑的和谐：欧洲歌剧院与音乐厅（1672-2022）",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-15T01:48:09.712616+00:00",
-      "source_date": "2026-08-14T09:20:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1183344/zai-chang-em-campo-hick-duarte-ge-ren-zhan-lan-clube",
-      "title": "在场（Em Campo），Hick Duarte 个人展览 / Clube",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-15T01:48:09.712632+00:00",
-      "source_date": "2026-08-14T13:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/zayed-national-museum-interiors-emirati-craft-material-cycles-time-agata-kurzela-studio/",
-      "title": "扎耶德国家博物馆的内饰编织了阿联酋的工艺、材料和时间循环",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-14T02:42:07.893029+00:00",
-      "source_date": "2026-08-13T23:55:29+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/design/stupid-engineerings-aluminum-wall-calendar-holiday-brain/",
-      "title": "愚蠢的工程为假期大脑提供了自己的铝制挂历",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-14T02:42:09.160738+00:00",
-      "source_date": "2026-08-13T14:00:48+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/technology/lincoln-sunset-interiors-2027-nautilus-monterey-refresh/",
-      "title": "林肯在蒙特利汽车周期间为 2027 年鹦鹉螺带来日落色调的内饰",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-14T02:42:10.940249+00:00",
-      "source_date": "2026-08-13T19:56:19+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/former-textile-warehouse-fractal-inspired-jaipur-rugs-showroom-mumbai-roar/",
-      "title": "孟买前纺织仓库改造成分形斋浦尔地毯陈列室",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-14T02:42:13.054891+00:00",
-      "source_date": "2026-08-13T18:10:41+00:00",
       "full_text": true
     }
   ]
