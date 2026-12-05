@@ -2,6 +2,186 @@
   "retention_days": 180,
   "articles": [
     {
+      "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "title": "UX Research Cheat Sheet",
+      "source": "Nielsen Norman Group",
+      "language": "en",
+      "published_at": "2026-12-05T07:37:17.315271+00:00",
+      "source_date": "2026-12-04T18:00:00+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6505557.html",
+      "title": "别再迷信AI一句话选品，我在WorkBuddy用4步跑通「亚马逊选品决策」工作流（附Skill/提示词）",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-05T07:37:17.315316+00:00",
+      "source_date": "2026-12-05T02:34:14+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/04/a-climbing-shoe-with-a-detachable-shell-could-change-how-climbers-experience-the-outdoors/?utm_source=rss&utm_medium=rss&utm_campaign=a-climbing-shoe-with-a-detachable-shell-could-change-how-climbers-experience-the-outdoors",
+      "title": "A Climbing Shoe With a Detachable Shell Could Change How Climbers Experience the Outdoors",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-05T07:38:53.188396+00:00",
+      "source_date": "2026-12-04T23:30:06+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/04/a-bluetooth-speaker-turns-bass-into-black-spikes-without-a-screen/?utm_source=rss&utm_medium=rss&utm_campaign=a-bluetooth-speaker-turns-bass-into-black-spikes-without-a-screen",
+      "title": "A Bluetooth Speaker Turns Bass Into Black Spikes Without a Screen",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-05T07:40:29.108428+00:00",
+      "source_date": "2026-12-04T22:30:50+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6505735.html",
+      "title": "完整剔除Claude偷写的毒代码！公开1套Gemini 4 Neon和Step 5的新工作流",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-05T07:40:29.108464+00:00",
+      "source_date": "2026-12-05T05:02:23+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6505594.html",
+      "title": "抖音Cli发布！疯狂实测后，我给你做了个开源skill！",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-05T07:40:29.108484+00:00",
+      "source_date": "2026-12-05T01:48:45+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@mohdbasit/oyela-design-system-one-system-for-a-social-fashion-marketplace-2f4773ffc1a4?source=rss------product_design-5",
+      "title": "Oyela Design System: one system for a social fashion marketplace",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-12-05T07:42:05.860015+00:00",
+      "source_date": "2026-12-05T04:31:03+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6505732.html",
+      "title": "抖音刚刚开放 CLI，AI 助手可以帮你发视频、配分身了！",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-05T07:42:05.860048+00:00",
+      "source_date": "2026-12-05T04:22:23+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6505754.html",
+      "title": "AI游戏，跑不出下一个“红果”",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-05T07:42:05.860065+00:00",
+      "source_date": "2026-12-05T06:32:34+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@greythinkinglab/i-stopped-believing-in-10-000-steps-so-i-built-a-walking-app-where-the-number-changes-every-day-9c12705d34c8?source=rss------product_design-5",
+      "title": "I stopped believing in 10,000 steps. So I built a walking app where the number changes every day.",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-12-05T07:43:04.460177+00:00",
+      "source_date": "2026-12-05T02:39:13+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/04/two-coats-zip-into-a-hammock-but-not-without-a-partner/?utm_source=rss&utm_medium=rss&utm_campaign=two-coats-zip-into-a-hammock-but-not-without-a-partner",
+      "title": "两件外套可以塞进吊床，但并非没有伙伴",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-05T07:44:39.433051+00:00",
+      "source_date": "2026-12-05T01:30:46+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/chuangye/6505719.html",
+      "title": "AI 搜索优化实战：15 亿美金独角兽 7 个月涨 46 倍，10 人零融资公司 43% 新用户来自 AI",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-05T07:44:39.433086+00:00",
+      "source_date": "2026-12-05T02:51:18+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/04/this-stunning-titanium-edc-knife-weighs-just-3-4-ounces-and-cuts-like-a-dream/?utm_source=rss&utm_medium=rss&utm_campaign=this-stunning-titanium-edc-knife-weighs-just-3-4-ounces-and-cuts-like-a-dream",
+      "title": "这款令人惊叹的钛 EDC 刀仅重 3.4 盎司，切割效果如梦如幻",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-05T07:46:15.899653+00:00",
+      "source_date": "2026-12-05T02:45:37+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6505494.html",
+      "title": "SAAS企业真的要倒闭了",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-05T07:46:15.899691+00:00",
+      "source_date": "2026-12-05T00:31:41+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6505739.html",
+      "title": "字节承认大模型没跑在最前面，为什么不靠别人的答案追赶？",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-05T07:46:15.899709+00:00",
+      "source_date": "2026-12-05T04:32:27+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/04/chargerless-ray-tracks-sleep-without-a-charging-cable/?utm_source=rss&utm_medium=rss&utm_campaign=chargerless-ray-tracks-sleep-without-a-charging-cable",
+      "title": "无充电器 Ray Track 无需充电线即可睡眠",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-05T07:47:52.386287+00:00",
+      "source_date": "2026-12-04T16:20:49+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/04/a-spell-actually-starts-recording-on-insta360s-harry-potter-x6/?utm_source=rss&utm_medium=rss&utm_campaign=a-spell-actually-starts-recording-on-insta360s-harry-potter-x6",
+      "title": "Insta360 的哈利波特 X6 上实际上开始录制咒语",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-05T07:49:29.171587+00:00",
+      "source_date": "2026-12-04T14:20:46+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+      "title": "Apple 最新入门级 AirPods 今天仅售 99 美元",
+      "source": "The Verge Design",
+      "language": "en",
+      "published_at": "2026-12-05T07:50:26.558693+00:00",
+      "source_date": "2026-12-04T17:53:03+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@jennagozali95/the-9-question-form-that-taught-me-more-than-my-pitch-deck-b10c5e7e38d7?source=rss------product_design-5",
+      "title": "9 个问题的表格教会我的不仅仅是我的宣传材料",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-12-05T07:52:22.612343+00:00",
+      "source_date": "2026-12-05T04:13:40+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.fastcompany.com/91574333/designing-for-the-edges-improves-the-center?utm_source=postup&utm_medium=email&utm_campaign=design&position=11&partner=newsletter&campaign_date=12052026",
+      "title": "边缘设计改善了中心",
+      "source": "Fast Company Design",
+      "language": "en",
+      "published_at": "2026-12-05T07:53:00.344404+00:00",
+      "source_date": "2026-07-17T12:00:00+00:00",
+      "full_text": false
+    },
+    {
       "url": "https://www.yankodesign.com/2026/12/03/mschfs-plastic-lawn-chair-refuses-to-sit-still/?utm_source=rss&utm_medium=rss&utm_campaign=mschfs-plastic-lawn-chair-refuses-to-sit-still",
       "title": "MSCHF’s Plastic Lawn Chair Refuses to Sit Still",
       "source": "Yanko Design",
@@ -17819,186 +17999,6 @@
       "language": "en",
       "published_at": "2026-08-17T01:53:29.088522+00:00",
       "source_date": "2026-08-16T18:03:10+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6447574.html",
-      "title": "GPT-5.6 把 Agent 做便宜了，但产品经理最该先改的不是模型",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-17T01:53:29.088562+00:00",
-      "source_date": "2026-08-16T04:40:51+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://uxdesign.cc/were-gorging-on-borrowed-trust-and-it-s-going-to-cost-us-2bc3f918caf5?source=rss----138adf9c44c---4",
-      "title": "我们正在吞噬借来的信任，这会让我们付出代价。",
-      "source": "UX Collective",
-      "language": "en",
-      "published_at": "2026-08-17T01:53:29.906439+00:00",
-      "source_date": "2026-08-13T04:37:38+00:00",
-      "full_text": false
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1183382/paso-nara-instituto-superior-de-arquitectura-y-diseno",
-      "title": "奈良关/高等建筑设计学院",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-17T01:53:30.115903+00:00",
-      "source_date": "2026-08-16T16:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://medium.com/@minal.hameed/why-a-polished-figma-file-can-still-be-an-incomplete-ux-design-cc9e057bf943?source=rss------user_experience-5",
-      "title": "为什么完善的 Figma 文件仍然是不完整的 UX 设计",
-      "source": "Medium · User Experience",
-      "language": "en",
-      "published_at": "2026-08-17T01:53:33.500595+00:00",
-      "source_date": "2026-08-16T15:33:37+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1183381/paso-nara-instituto-superior-de-arquitectura-y-diseno",
-      "title": "奈良关/高等建筑设计学院",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-17T01:53:34.914758+00:00",
-      "source_date": "2026-08-16T16:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1183378/linea-house-instinto-estudio",
-      "title": "House Line / Instinto Studio",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-17T01:53:36.267097+00:00",
-      "source_date": "2026-08-14T15:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1183359/shao-bing-qiao-snohetta-plus-sbp",
-      "title": "哨兵桥 / Snøhetta + sbp",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-17T01:53:36.267138+00:00",
-      "source_date": "2026-08-17T07:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1183362/bossard-xue-xiao-gut-deubelbeiss-nill-architekten",
-      "title": "Bossard 学校 / Gut Deubelbeiss Nill Architects",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-17T01:53:37.364068+00:00",
-      "source_date": "2026-08-17T06:00:00+00:00",
-      "full_text": false
-    },
-    {
-      "url": "https://medium.com/@rakeshmanjhi/agentic-ai-for-ux-ui-designers-and-researchers-6f6b3259fe04?source=rss------product_design-5",
-      "title": "面向 UX/UI 设计师和研究人员的代理 AI",
-      "source": "Medium · Product Design",
-      "language": "en",
-      "published_at": "2026-08-16T01:55:35.247723+00:00",
-      "source_date": "2026-08-15T20:46:33+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/design/traditional-potter-stand-timber-bench-stretching-cat-mach-architects-beijing/",
-      "title": "传统的陶艺台变成了一张木凳，形状像一只伸展的猫",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-16T01:55:37.061742+00:00",
-      "source_date": "2026-08-15T14:15:08+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://medium.com/@hirufernando1107/from-user-problems-to-better-experiences-ux-research-ia-interaction-design-7b3d5d4f37f7?source=rss------user_experience-5",
-      "title": "从用户问题到更好的体验：UX 研究、IA 和交互设计",
-      "source": "Medium · User Experience",
-      "language": "en",
-      "published_at": "2026-08-16T01:55:47.174471+00:00",
-      "source_date": "2026-08-15T13:16:32+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/nonhuman-residents-multispecies-design-wildlife-biodiversity/",
-      "title": "谁能住在墙里？建筑为非人类居民腾出空间",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-16T01:55:48.395334+00:00",
-      "source_date": "2026-08-15T20:35:31+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/art/milan-apartment-bursting-thousands-twentieth-century-masterpieces/",
-      "title": "这座米兰公寓充满了数千件二十世纪的杰作",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-16T01:55:50.406552+00:00",
-      "source_date": "2026-08-15T07:45:15+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://uxdesign.cc/how-to-become-an-ai-designer-ff8ee8aed205?source=rss----138adf9c44c---4",
-      "title": "如何成为一名人工智能设计师",
-      "source": "UX Collective",
-      "language": "en",
-      "published_at": "2026-08-16T01:55:51.210889+00:00",
-      "source_date": "2026-08-15T13:16:28+00:00",
-      "full_text": false
-    },
-    {
-      "url": "https://www.archdaily.com/1183343/in-campo-solo-exhibition-by-hick-duarte-clube",
-      "title": "在坎波，Hick Duarte / Clube 个展",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-16T01:55:52.109315+00:00",
-      "source_date": "2026-08-14T13:00:00+00:00",
-      "full_text": false
-    },
-    {
-      "url": "https://www.woshipm.com/share/6447609.html",
-      "title": "实测GLM 5.3｜重回开源国模一哥",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-16T01:55:52.109355+00:00",
-      "source_date": "2026-08-15T09:02:21+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1181917/how-the-arts-and-crafts-movement-still-shapes-contemporary-architecture",
-      "title": "工艺美术运动如何塑造当代建筑",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-16T01:56:01.782705+00:00",
-      "source_date": "2026-08-15T07:30:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6447663.html",
-      "title": "上线12小时5万星，DeepSeek Harness实测：能干活，但得盯着",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-16T01:56:01.782744+00:00",
-      "source_date": "2026-08-15T11:54:54+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1183248/common-days-ka-pei-guan-ins-gong-zuo-shi",
-      "title": "Common Days 咖啡馆 / INS 工作室",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-16T01:56:01.782764+00:00",
-      "source_date": "2026-08-15T21:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6447245.html",
-      "title": "没有用户数据时，我怎样验证一个 RAG 知识库 MVP",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-16T01:56:01.782785+00:00",
-      "source_date": "2026-08-15T07:12:19+00:00",
       "full_text": true
     }
   ]
