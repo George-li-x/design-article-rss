@@ -2,6 +2,186 @@
   "retention_days": 180,
   "articles": [
     {
+      "url": "https://www.yankodesign.com/2026/12/06/a-cargo-bike-can-haul-660-pounds-without-the-bulk-of-a-van/?utm_source=rss&utm_medium=rss&utm_campaign=a-cargo-bike-can-haul-660-pounds-without-the-bulk-of-a-van",
+      "title": "一辆货运自行车可以运输 660 磅的重量，但没有货车的体积",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-07T07:58:19.109033+00:00",
+      "source_date": "2026-12-06T16:20:15+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6506240.html",
+      "title": "AI办公：当人人都能交出80分的成果，80分就不再值钱了",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-07T07:58:19.109071+00:00",
+      "source_date": "2026-12-07T02:33:32+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/06/winter-running-gear-without-the-flash-nike-gyakusou-is-back/?utm_source=rss&utm_medium=rss&utm_campaign=winter-running-gear-without-the-flash-nike-gyakusou-is-back",
+      "title": "没有闪光灯的冬季跑步装备：Nike Gyakusou 回归",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-07T07:59:55.302116+00:00",
+      "source_date": "2026-12-06T23:30:03+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/06/the-iphone-duo-flip-concept-turns-apples-foldable-phone-into-an-expensive-pocket-square/?utm_source=rss&utm_medium=rss&utm_campaign=the-iphone-duo-flip-concept-turns-apples-foldable-phone-into-an-expensive-pocket-square",
+      "title": "iPhone Duo Flip 概念将苹果的可折叠手机变成了昂贵的口袋巾",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-07T08:01:50.461350+00:00",
+      "source_date": "2026-12-06T21:45:05+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6506153.html",
+      "title": "AI时代不缺会做产品的人",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-07T08:01:50.461387+00:00",
+      "source_date": "2026-12-07T02:17:39+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@SamerTallauze/the-end-of-static-interfaces-why-2027-could-redefine-product-design-5205e02c4544?source=rss------product_design-5",
+      "title": "The End of Static Interfaces? Why 2027 Could Redefine Product Design",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-12-07T08:03:07.688163+00:00",
+      "source_date": "2026-12-07T07:21:55+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@omerciftci/how-will-ai-change-the-role-of-the-product-designer-32d2bea788b8?source=rss------product_design-5",
+      "title": "How Will AI Change the Role of the Product Designer?",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-12-07T08:06:19.754955+00:00",
+      "source_date": "2026-12-07T07:37:51+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6506338.html",
+      "title": "Claude、GPT、DeepSeek同场实测！60项任务横评13个具身AI系统",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-07T08:06:19.754989+00:00",
+      "source_date": "2026-12-07T03:20:50+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/06/apple-should-have-made-this-keyboard/?utm_source=rss&utm_medium=rss&utm_campaign=apple-should-have-made-this-keyboard",
+      "title": "Apple should have made this keyboard",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-07T08:08:14.854963+00:00",
+      "source_date": "2026-12-07T02:45:01+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/06/nubeos-limited-edition-atari-7800-watch-turns-a-joystick-into-a-seconds-hand/?utm_source=rss&utm_medium=rss&utm_campaign=nubeos-limited-edition-atari-7800-watch-turns-a-joystick-into-a-seconds-hand",
+      "title": "Nubeo’s limited-edition Atari 7800 watch turns a joystick into a seconds hand",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-07T08:10:29.971443+00:00",
+      "source_date": "2026-12-06T18:20:16+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6506353.html",
+      "title": "手把手教你免费搭建AI智能客服机器人",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-07T08:10:29.971484+00:00",
+      "source_date": "2026-12-07T03:22:18+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/share/6506357.html",
+      "title": "QQ上线“即时闪聊”",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-07T08:10:29.971499+00:00",
+      "source_date": "2026-12-07T03:42:55+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/share/6506398.html",
+      "title": "从0到1的商业进化：跨越机会与成功之间的鸿沟",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-07T08:10:29.971516+00:00",
+      "source_date": "2026-12-07T07:09:55+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/06/5-best-desk-gadgets-of-december-2026/?utm_source=rss&utm_medium=rss&utm_campaign=5-best-desk-gadgets-of-december-2026",
+      "title": "5 Best Desk Gadgets of December 2026",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-07T08:12:44.458445+00:00",
+      "source_date": "2026-12-06T12:40:09+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6506377.html",
+      "title": "Token钱包想得挺美",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-07T08:12:44.458485+00:00",
+      "source_date": "2026-12-07T03:40:41+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/evaluating/6506255.html",
+      "title": "Kimi Work 产品分析：桌面 Agent 赛道的模型公司样本",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-07T08:12:44.458509+00:00",
+      "source_date": "2026-12-07T03:27:12+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/06/logitechs-mx-master-4-creator-edition-has-a-secret-calendar-printed-on-it/?utm_source=rss&utm_medium=rss&utm_campaign=logitechs-mx-master-4-creator-edition-has-a-secret-calendar-printed-on-it",
+      "title": "Logitech’s MX Master 4 Creator Edition has a secret calendar printed on it",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-07T08:14:20.475036+00:00",
+      "source_date": "2026-12-06T14:20:29+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@graphicdigits/interactive-vs-pdf-brochures-which-digital-format-fits-b2b-sales-8aac66b57779?source=rss------user_experience-5",
+      "title": "Interactive vs PDF Brochures: Which Digital Format Fits B2B Sales?",
+      "source": "Medium · User Experience",
+      "language": "en",
+      "published_at": "2026-12-07T08:19:28.485846+00:00",
+      "source_date": "2026-12-07T06:31:01+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/06/5-best-japanese-kitchen-tools-of-december-2026/?utm_source=rss&utm_medium=rss&utm_campaign=5-best-japanese-kitchen-tools-of-december-2026",
+      "title": "5 Best Japanese Kitchen Tools of December 2026",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-07T08:21:44.635659+00:00",
+      "source_date": "2026-12-07T00:30:49+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.fastcompany.com/91574333/designing-for-the-edges-improves-the-center?utm_source=postup&utm_medium=email&utm_campaign=design&position=11&partner=newsletter&campaign_date=12072026",
+      "title": "Designing for the edges improves the center",
+      "source": "Fast Company Design",
+      "language": "en",
+      "published_at": "2026-12-07T08:22:22.980760+00:00",
+      "source_date": "2026-07-17T12:00:00+00:00",
+      "full_text": false
+    },
+    {
       "url": "https://www.yankodesign.com/2026/12/05/5-ai-desk-gadgets-you-can-reprogram-without-code/?utm_source=rss&utm_medium=rss&utm_campaign=5-ai-desk-gadgets-you-can-reprogram-without-code",
       "title": "5 AI Desk Gadgets You Can Reprogram Without Code",
       "source": "Yanko Design",
@@ -17820,186 +18000,6 @@
       "published_at": "2026-08-20T01:48:53.347899+00:00",
       "source_date": "2026-08-19T09:10:00+00:00",
       "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/design/reza-raeisifar-saber-abar-steel-spheres-chairs-lamps-pet-homes/",
-      "title": "Reza Raeisifar 和 Saber Abar 将钢球堆叠成椅子、灯具和宠物屋",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-19T01:50:37.837392+00:00",
-      "source_date": "2026-08-18T14:46:06+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/contemporary-orangery-georgia-ancient-botanical-mythology-hecates-garden/",
-      "title": "当代橘园重新构想赫卡忒花园的古代植物神话",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-19T01:50:38.755024+00:00",
-      "source_date": "2026-08-18T10:00:39+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/intricate-exoskeleton-powerhouse-parramatta-sydney-australia-moreau-kusunoki-genton/",
-      "title": "帕拉马塔发电站将于 2026 年 11 月开幕，并举办由 OMA/AMO 设计的展览",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-19T01:50:39.755519+00:00",
-      "source_date": "2026-08-18T07:45:38+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1183504/damata-house-melina-romano",
-      "title": "达玛塔住宅 / Melina Romano",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-19T01:50:41.482897+00:00",
-      "source_date": "2026-08-18T13:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/pd/6449500.html",
-      "title": "从效果图到量产：硬件产品为什么频繁出现“颜值缩水”？——为什么好设计总是输在量产最后一公里",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-19T01:50:41.482945+00:00",
-      "source_date": "2026-08-18T09:03:11+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1042609/designing-quietly-rethinking-architectures-overlooked-surface",
-      "title": "安静地设计：重新思考建筑被忽视的表面",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-19T01:50:45.526380+00:00",
-      "source_date": "2026-08-18T01:30:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://medium.com/@bahriyesevval/what-i-learned-auditing-35-youth-fintech-financial-literacy-apps-e2902d6b1996?source=rss------user_experience-5",
-      "title": "我在审核 35+ 青年金融科技和金融素养应用程序时学到了什么",
-      "source": "Medium · User Experience",
-      "language": "en",
-      "published_at": "2026-08-19T01:50:47.970010+00:00",
-      "source_date": "2026-08-19T01:26:11+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6449052.html",
-      "title": "产品经理AI提效实践(二)：以看板开发为例",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-19T01:50:47.970049+00:00",
-      "source_date": "2026-08-19T01:39:46+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1183503/casa-damata-melina-romano",
-      "title": "达马塔之家 / Melina Romano",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-19T01:50:49.384532+00:00",
-      "source_date": "2026-08-18T13:00:00+00:00",
-      "full_text": false
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6450185.html",
-      "title": "做智能体最容易踩的误区：从“功能清单”转向“服务闭环”",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-19T01:50:49.384575+00:00",
-      "source_date": "2026-08-18T09:06:21+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/design/19th-century-coffee-table-articulated-computer-arms-canine-form/",
-      "title": "19 世纪的咖啡桌配有铰接式电脑臂，呈现犬类形状",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-19T01:50:49.694837+00:00",
-      "source_date": "2026-08-18T09:30:16+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/it/6450341.html",
-      "title": "AI疯狂生成一切，审美降级之下什么才是核心竞争力？",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-19T01:50:49.694885+00:00",
-      "source_date": "2026-08-19T01:34:56+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1183476/cheng-san-zhi-jia-bian-jie-shou-wang-zhe-cha-she-ban-gong-shi",
-      "title": "撑伞之家，边界守望者 / 察社办公室",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-19T01:50:49.694910+00:00",
-      "source_date": "2026-08-19T00:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1183472/graham-foundation-announces-45-new-grants-for-projects-expanding-architectural-discourse-in-2026",
-      "title": "格雷厄姆基金会宣布 2026 年为扩大建筑话语的项目提供 45 项新资助",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-19T01:50:55.576087+00:00",
-      "source_date": "2026-08-18T05:30:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/design/vcu-arts-qatar-thresholds-of-perception-venice-biennale-2026-interview/",
-      "title": "VCUarts 卡塔尔在 2026 年威尼斯双年展上探索“感知的门槛”",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-18T01:48:25.626075+00:00",
-      "source_date": "2026-08-17T10:00:18+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/technology/405-days-sketch-supercar-audi-nuvolari-monterey-car-week-quail-2026/",
-      "title": "从草图到超级跑车 405 天，奥迪 Nuvolari 抵达蒙特利",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-18T01:48:26.414472+00:00",
-      "source_date": "2026-08-17T21:13:38+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1183429/loose-fit-provisional-and-participatory-practices-from-east-asia",
-      "title": "松散配合：东亚的临时性和参与性实践",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-18T01:48:27.232408+00:00",
-      "source_date": "2026-08-17T09:05:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/art/open-source-paint-archive-reusable-biomaterials-earth-pigments-fine-art-sophia-collender/",
-      "title": "开源涂料档案探索可重复使用的生物材料和美术颜料",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-18T01:48:28.980136+00:00",
-      "source_date": "2026-08-17T13:57:02+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://uxdesign.cc/rethinking-leadership-judgment-as-bottleneck-ethical-ux-for-machines-5927df9a399e?source=rss----138adf9c44c---4",
-      "title": "重新思考领导力、判断瓶颈、机器的道德用户体验",
-      "source": "UX Collective",
-      "language": "en",
-      "published_at": "2026-08-18T01:48:30.223868+00:00",
-      "source_date": "2026-08-17T11:23:18+00:00",
-      "full_text": false
-    },
-    {
-      "url": "https://uxdesign.cc/the-feature-was-fine-so-why-did-users-keep-hiding-it-58082b6f3abf?source=rss----138adf9c44c---4",
-      "title": "这个功能很好。那么为什么用户一直隐藏它呢？",
-      "source": "UX Collective",
-      "language": "en",
-      "published_at": "2026-08-18T01:48:31.005253+00:00",
-      "source_date": "2026-08-17T11:22:10+00:00",
-      "full_text": false
     }
   ]
 }
