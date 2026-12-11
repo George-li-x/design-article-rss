@@ -2,6 +2,186 @@
   "retention_days": 180,
   "articles": [
     {
+      "url": "https://www.woshipm.com/ai/6509047.html",
+      "title": "界面变薄，数据变贵：卖 MCP 是否是个好生意",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-11T14:56:47.986730+00:00",
+      "source_date": "2026-12-11T09:51:46+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/share/6509154.html",
+      "title": "都在做 Personal Agent，那产品的交互还需要做吗？",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-11T14:56:47.986757+00:00",
+      "source_date": "2026-12-11T07:50:12+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://uxdesign.cc/ive-seen-this-movie-before-what-past-technology-waves-tell-us-about-ai-044d9e1d90e8?source=rss----138adf9c44c---4",
+      "title": "我以前看过这部电影：过去的技术浪潮告诉我们关于人工智能的事情",
+      "source": "UX Collective",
+      "language": "en",
+      "published_at": "2026-12-11T14:57:25.254176+00:00",
+      "source_date": "2026-12-10T20:36:39+00:00",
+      "full_text": false
+    },
+    {
+      "url": "https://uxdesign.cc/design-meet-the-lawyers-e4884ae1619b?source=rss----138adf9c44c---4",
+      "title": "设计、会见律师",
+      "source": "UX Collective",
+      "language": "en",
+      "published_at": "2026-12-11T14:58:04.246734+00:00",
+      "source_date": "2026-12-10T20:35:42+00:00",
+      "full_text": false
+    },
+    {
+      "url": "https://www.woshipm.com/chuangye/6509005.html",
+      "title": "杭州7个人，没有办公室，靠一款健康 App 做到了年收入上千万元",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-11T14:58:04.246775+00:00",
+      "source_date": "2026-12-11T07:09:05+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/11/nike-sbs-p-rod-1-has-cowboy-boot-style-and-a-hidden-message/?utm_source=rss&utm_medium=rss&utm_campaign=nike-sbs-p-rod-1-has-cowboy-boot-style-and-a-hidden-message",
+      "title": "Nike SB 的 P-Rod 1 具有牛仔靴风格和隐藏信息",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-11T14:59:39.718885+00:00",
+      "source_date": "2026-12-11T14:20:39+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@ritikaweb3task/what-makes-a-website-truly-good-a-developer-shares-what-experience-has-taught-him-8b0b584c4e15?source=rss------user_experience-5",
+      "title": "是什么让一个网站真正优秀？开发人员分享经验教训",
+      "source": "Medium · User Experience",
+      "language": "en",
+      "published_at": "2026-12-11T15:00:56.036528+00:00",
+      "source_date": "2026-12-11T10:52:53+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6509101.html",
+      "title": "我电脑里装了十多个 Agent，终于有人能管管他们了",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-11T15:00:56.036563+00:00",
+      "source_date": "2026-12-11T09:58:53+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@graphicdigits/custom-website-design-brief-what-to-prepare-before-hiring-a-designer-292e68683df1?source=rss------user_experience-5",
+      "title": "定制网站设计简介：聘请设计师之前需要准备什么",
+      "source": "Medium · User Experience",
+      "language": "en",
+      "published_at": "2026-12-11T15:07:20.583930+00:00",
+      "source_date": "2026-12-11T13:57:47+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://uxdesign.cc/form-follows-prompt-3e8ddeb42f2e?source=rss----138adf9c44c---4",
+      "title": "表格遵循提示",
+      "source": "UX Collective",
+      "language": "en",
+      "published_at": "2026-12-11T15:08:00.121354+00:00",
+      "source_date": "2026-12-10T20:35:13+00:00",
+      "full_text": false
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6508965.html",
+      "title": "终于找到了打折的MiniMax M4和GLM5.4，狠狠测一下",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-11T15:08:00.121395+00:00",
+      "source_date": "2026-12-11T07:08:28+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/10/wesns-165-magnacut-pocket-knife-has-the-most-satisfying-button-lock-ever-made/?utm_source=rss&utm_medium=rss&utm_campaign=wesns-165-magnacut-pocket-knife-has-the-most-satisfying-button-lock-ever-made",
+      "title": "WESN 售价 165 美元的 MagnaCut 小刀拥有有史以来最令人满意的按钮锁",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-11T15:09:35.819913+00:00",
+      "source_date": "2026-12-11T02:45:11+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@baniphul-anand/my-eight-year-old-rewrote-my-elevator-pitch-86f27df5e99e?source=rss------product_design-5",
+      "title": "我八岁的孩子重写了我的电梯演讲",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-12-11T15:10:51.724265+00:00",
+      "source_date": "2026-12-11T14:12:58+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6509166.html",
+      "title": "聊聊AI产品的「伪需求」：为什么豆包能干掉学习机？",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-11T15:10:51.724299+00:00",
+      "source_date": "2026-12-11T07:53:34+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/10/huawei-freebuds-7-review-light-on-the-ears-clear-on-calls/?utm_source=rss&utm_medium=rss&utm_campaign=huawei-freebuds-7-review-light-on-the-ears-clear-on-calls",
+      "title": "华为FreeBuds 7评测：耳朵轻盈，通话清晰",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-11T15:13:47.925866+00:00",
+      "source_date": "2026-12-10T14:30:18+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/11/keychron-b0-max-adds-a-number-pad-to-your-desk-only-when-you-need-it/?utm_source=rss&utm_medium=rss&utm_campaign=keychron-b0-max-adds-a-number-pad-to-your-desk-only-when-you-need-it",
+      "title": "Keychron B0 Max 仅在您需要时才在您的办公桌上添加数字键盘",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-11T15:15:21.078647+00:00",
+      "source_date": "2026-12-11T11:07:29+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/11/qring-titan-2-duo-is-a-two-tone-smart-ring-that-plays-well-with-jewelry/?utm_source=rss&utm_medium=rss&utm_campaign=qring-titan-2-duo-is-a-two-tone-smart-ring-that-plays-well-with-jewelry",
+      "title": "Qring Titan 2 Duo 是一款双色智能戒指，可与珠宝完美搭配",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-11T15:16:57.235291+00:00",
+      "source_date": "2026-12-11T10:15:14+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/10/blacklight-reveals-a-hidden-forest-in-house-of-hackneys-wallpaper/?utm_source=rss&utm_medium=rss&utm_campaign=blacklight-reveals-a-hidden-forest-in-house-of-hackneys-wallpaper",
+      "title": "《黑光》揭示了哈克尼之家壁纸中隐藏的森林",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-11T15:18:32.854497+00:00",
+      "source_date": "2026-12-10T22:30:13+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/share/6509073.html",
+      "title": "DeepSeek多次押注，优势能打，劣势也扎眼",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-11T15:18:32.854531+00:00",
+      "source_date": "2026-12-11T09:55:25+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/pd/6509157.html",
+      "title": "AI功能灰度上线，真不是拨个开关那么简单",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-11T15:18:32.854550+00:00",
+      "source_date": "2026-12-11T07:52:07+00:00",
+      "full_text": true
+    },
+    {
       "url": "https://medium.com/@prachevs/maturidade-em-ux-o-que-vai-al%C3%A9m-das-telas-2aff2387768c?source=rss------user_experience-5",
       "title": "用户体验成熟度：屏幕之外的内容",
       "source": "Medium · User Experience",
@@ -17819,186 +17999,6 @@
       "language": "en",
       "published_at": "2026-08-24T01:55:38.201938+00:00",
       "source_date": "2026-08-23T06:14:46+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1183789/ji-yi-zhi-jia-studio-lagom",
-      "title": "记忆之家 / Studio Lagom",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-24T01:55:38.202030+00:00",
-      "source_date": "2026-08-24T07:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6453079.html",
-      "title": "Pi：一个把“被听见”做成产品的 AI，为什么动人，也难赢",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-24T01:55:38.202066+00:00",
-      "source_date": "2026-08-24T01:28:39+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6453071.html",
-      "title": "OpenAI开放Codex Harness，Agent产品需要重新设计权限",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-24T01:55:38.202110+00:00",
-      "source_date": "2026-08-24T01:28:53+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6453010.html",
-      "title": "WorkBuddy的备胎+对手华为WorkSwarm使用测试",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-24T01:55:38.202144+00:00",
-      "source_date": "2026-08-24T01:08:53+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1183690/zimbro-house-stemmer-rodrigues-arquitetura",
-      "title": "Zimbro House / Stemmer Rodrigues Arquitetura",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-24T01:55:39.434710+00:00",
-      "source_date": "2026-08-23T15:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/share/6452993.html",
-      "title": "从“明星式”品牌到“管家式”品牌：下一代品牌的成长思考",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-24T01:55:39.434763+00:00",
-      "source_date": "2026-08-24T01:03:14+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6453025.html",
-      "title": "对话 Claude Code 之父：当模型越来越聪明，还在设计复杂工作流的人只是在假装做产品",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-24T01:55:39.434802+00:00",
-      "source_date": "2026-08-23T10:42:02+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/readers/deliberately-uncomfortable-stainless-steel-chair-sitting-social-commentary/",
-      "title": "deliberately uncomfortable stainless steel chair turns sitting into social commentary",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-24T01:55:41.222252+00:00",
-      "source_date": "2026-08-23T20:43:31+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6448678.html",
-      "title": "3年烧掉1400万美元做“读脑耳机”，最后靠一个 AI 输入法翻身",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-24T01:55:41.222306+00:00",
-      "source_date": "2026-08-23T06:03:04+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/technology/car-garage-home-residential-design-supercar-towers-miami/",
-      "title": "when the car moves upstairs, the garage becomes part of the home",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-24T01:55:42.226185+00:00",
-      "source_date": "2026-08-23T10:50:09+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://medium.com/@737shirley/trust-before-automation-a-framework-for-designing-human-centered-ai-products-ec709c302d39?source=rss------product_design-5",
-      "title": "Trust Before Automation: A Framework for Designing Human-Centered AI Products",
-      "source": "Medium · Product Design",
-      "language": "en",
-      "published_at": "2026-08-24T01:55:45.288780+00:00",
-      "source_date": "2026-08-23T22:35:42+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6452868.html",
-      "title": "从一次危重猫接诊，看动物医院该怎么做 RAG",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-24T01:55:45.288827+00:00",
-      "source_date": "2026-08-23T10:14:08+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1183796/nooba-building-saraiva-plus-associados",
-      "title": "Nooba Building / Saraiva + Associados",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-24T01:55:46.247734+00:00",
-      "source_date": "2026-08-23T13:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1183167/housing-on-top-of-the-petrol-station-gut-deubelbeiss-nill-architekten",
-      "title": "Housing on top of the petrol station / Gut Deubelbeiss Nill Architekten",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-24T01:55:47.840169+00:00",
-      "source_date": "2026-08-23T06:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/939644/11-colombian-houses-that-feature-exposed-brick",
-      "title": "12 Colombian Houses Featuring Exposed Brick",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-24T01:55:49.105435+00:00",
-      "source_date": "2026-08-21T07:30:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://medium.com/@blumintdigital/the-safest-customer-database-is-the-one-you-never-build-5a3360fea274?source=rss------product_design-5",
-      "title": "The Safest Customer Database Is the One You Never Build",
-      "source": "Medium · Product Design",
-      "language": "en",
-      "published_at": "2026-08-24T01:55:51.739291+00:00",
-      "source_date": "2026-08-24T00:05:55+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1183666/raw-and-warm-zhu-zhai-habitat-architects",
-      "title": "Raw & Warm 住宅 / Habitat Architects",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-24T01:55:52.313470+00:00",
-      "source_date": "2026-08-23T21:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1183765/lin-jie-zhi-jia-madras-spaces",
-      "title": "临界之家 / Madras Spaces",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-24T01:55:52.313517+00:00",
-      "source_date": "2026-08-23T17:00:00+00:00",
-      "full_text": false
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6452857.html",
-      "title": "对话 Anthropic 产品负责人：不懂评测的 AI 产品负责人，只是在假装做产品",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-23T01:57:41.499431+00:00",
-      "source_date": "2026-08-22T15:01:15+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/design/pyramids-and-maya-forms-shape-coco-brun-and-sten-studios-stone-vessels/",
-      "title": "pyramids and maya forms shape coco brun and sten studio’s stone vessels",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-23T01:57:43.918562+00:00",
-      "source_date": "2026-08-22T07:13:11+00:00",
       "full_text": true
     }
   ]
