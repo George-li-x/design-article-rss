@@ -2,6 +2,186 @@
   "retention_days": 180,
   "articles": [
     {
+      "url": "https://www.woshipm.com/ai/6510186.html",
+      "title": "千问办公上线「应用」与开放平台：当软件边界消融，阿里想建一个企业级 Agent OS",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-14T13:55:44.228614+00:00",
+      "source_date": "2026-12-14T08:14:13+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/share/6437206.html",
+      "title": "八年总结：产品思想“谈恋爱”最终章",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-14T13:55:44.228640+00:00",
+      "source_date": "2026-12-14T07:17:54+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
+      "title": "A forklift to pick a daisy, form follows prompt, breaking the rules",
+      "source": "UX Collective",
+      "language": "en",
+      "published_at": "2026-12-14T13:56:21.222528+00:00",
+      "source_date": "2026-12-14T12:10:16+00:00",
+      "full_text": false
+    },
+    {
+      "url": "https://medium.com/@aditya.sur2001/ai-loading-state-ui-should-let-people-leave-9899978737ec?source=rss------product_design-5",
+      "title": "AI loading state UI should let people leave",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-12-14T13:58:17.318384+00:00",
+      "source_date": "2026-12-14T13:42:03+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6510238.html",
+      "title": "企业 AI 转型第一课：如何选出最值得做的业务？",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-14T13:58:17.318423+00:00",
+      "source_date": "2026-12-14T10:54:57+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/13/pocket-sized-linux-computer-has-a-blackberry-style-keyboard-to-write-and-run-code/?utm_source=rss&utm_medium=rss&utm_campaign=pocket-sized-linux-computer-has-a-blackberry-style-keyboard-to-write-and-run-code",
+      "title": "Pocket-sized Linux computer has a BlackBerry-style keyboard to write and run code",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-14T14:00:51.075228+00:00",
+      "source_date": "2026-12-14T02:45:07+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6510166.html",
+      "title": "刚刚，TRAE悄悄上线Agent Team，多Agent进入2.0时代！",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-14T14:00:51.075309+00:00",
+      "source_date": "2026-12-14T08:12:15+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@aditya.sur2001/ai-loading-state-ui-should-let-people-leave-9899978737ec?source=rss------design-5",
+      "title": "AI loading state UI should let people leave",
+      "source": "Medium · Design",
+      "language": "en",
+      "published_at": "2026-12-14T14:02:46.798379+00:00",
+      "source_date": "2026-12-14T13:42:03+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/14/hp-elitepad-g2i-gives-you-a-laptop-keyboard-without-making-you-carry-it-everywhere/?utm_source=rss&utm_medium=rss&utm_campaign=hp-elitepad-g2i-gives-you-a-laptop-keyboard-without-making-you-carry-it-everywhere",
+      "title": "HP ElitePad G2i Gives You a Laptop Keyboard Without Making You Carry It Everywhere",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-14T14:04:23.280097+00:00",
+      "source_date": "2026-12-14T09:15:04+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/13/xiaomis-smart-speaker-2-pro-looks-like-a-homepod-mini-that-grew-a-personality/?utm_source=rss&utm_medium=rss&utm_campaign=xiaomis-smart-speaker-2-pro-looks-like-a-homepod-mini-that-grew-a-personality",
+      "title": "Xiaomi’s Smart Speaker 2 Pro looks like a HomePod mini that grew a personality",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-14T14:05:59.655126+00:00",
+      "source_date": "2026-12-13T14:20:15+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/share/6510018.html",
+      "title": "你知道用户的“愿望”是什么吗？",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-14T14:05:59.655171+00:00",
+      "source_date": "2026-12-14T09:00:43+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6510093.html",
+      "title": "从“用了AI”到“AI原生”：蚂蚁数科如何用Harness和Loop重塑企业级研发体系？",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-14T14:05:59.655196+00:00",
+      "source_date": "2026-12-14T08:37:17+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6510223.html",
+      "title": "清华校友做无线脑机接口获a16z领投，累计融资2.65亿美元，让失语者重新开口",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-14T14:05:59.655220+00:00",
+      "source_date": "2026-12-14T09:34:54+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/13/ankers-new-8-6mm-magsafe-power-bank-packs-5000mah-and-a-safer-battery-design/?utm_source=rss&utm_medium=rss&utm_campaign=ankers-new-8-6mm-magsafe-power-bank-packs-5000mah-and-a-safer-battery-design",
+      "title": "Anker’s New 8.6mm MagSafe Power Bank Packs 5,000mAh and a Safer Battery Design",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-14T14:07:16.861777+00:00",
+      "source_date": "2026-12-13T21:45:41+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/13/8bitdo-brings-snes-style-to-pc-gaming-without-the-cord/?utm_source=rss&utm_medium=rss&utm_campaign=8bitdo-brings-snes-style-to-pc-gaming-without-the-cord",
+      "title": "8BitDo Brings SNES Style to PC Gaming Without the Cord",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-14T14:08:53.454290+00:00",
+      "source_date": "2026-12-13T18:20:50+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/chuangye/6510195.html",
+      "title": "一家中国 AI 音乐公司，没有照着 Suno 做产品，却做到了月收入200万美元",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-14T14:08:53.454331+00:00",
+      "source_date": "2026-12-14T09:29:36+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@thewiredkontent/your-return-policy-exists-but-can-a-shopper-find-the-relevant-condition-442d946a7be5?source=rss------user_experience-5",
+      "title": "Your Return Policy Exists, but Can a Shopper Find the Relevant Condition?",
+      "source": "Medium · User Experience",
+      "language": "en",
+      "published_at": "2026-12-14T14:09:51.154753+00:00",
+      "source_date": "2026-12-14T13:31:01+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+      "source": "The Verge Design",
+      "language": "en",
+      "published_at": "2026-12-14T14:12:17.183705+00:00",
+      "source_date": "2026-12-13T15:34:23+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.fastcompany.com/91574333/designing-for-the-edges-improves-the-center?utm_source=postup&utm_medium=email&utm_campaign=design&position=12&partner=newsletter&campaign_date=12142026",
+      "title": "Designing for the edges improves the center",
+      "source": "Fast Company Design",
+      "language": "en",
+      "published_at": "2026-12-14T14:12:52.569286+00:00",
+      "source_date": "2026-07-17T12:00:00+00:00",
+      "full_text": false
+    },
+    {
+      "url": "https://www.theverge.com/entertainment/1048609/best-games-2026",
+      "title": "The best games of 2026",
+      "source": "The Verge Design",
+      "language": "en",
+      "published_at": "2026-12-14T14:14:48.741655+00:00",
+      "source_date": "2026-12-11T15:34:18+00:00",
+      "full_text": true
+    },
+    {
       "url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca?source=rss----138adf9c44c---4",
       "title": "人工智能不会告诉你你需要听到的内容。你的想法很糟糕。",
       "source": "UX Collective",
@@ -17819,186 +17999,6 @@
       "language": "en",
       "published_at": "2026-08-28T11:18:45.631213+00:00",
       "source_date": "2026-08-28T06:15:10+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1183662/doble-erre-morphism",
-      "title": "Hybrid Infrastructure Doble Erre / Morphism",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-28T11:18:46.316374+00:00",
-      "source_date": "2026-08-28T03:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/technology/joshua-vides-mercedes-benz-sl500-drawing-painted-black-white-auction/",
-      "title": "joshua vides’ mercedes SL500 looks like a drawing, and now it’s up for auction",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-28T11:18:47.063899+00:00",
-      "source_date": "2026-08-27T20:35:29+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/pd/6455612.html",
-      "title": "广告商业化变现2：产品经理的8个核心命题",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-28T11:18:47.063945+00:00",
-      "source_date": "2026-08-28T06:12:17+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1183842/hun-he-ji-chu-she-shi-doble-erre-plus-morphism",
-      "title": "混合基础设施 / Doble Erre + Morphism",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-28T11:18:47.063975+00:00",
-      "source_date": "2026-08-28T03:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/embodied/6455670.html",
-      "title": "在具身智能行业，产品经理能干什么？",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-28T11:18:47.064003+00:00",
-      "source_date": "2026-08-28T01:15:28+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6456015.html",
-      "title": "美国红杉预言的模应一体，Loopit是值得重点关注的样本",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-28T11:18:47.064032+00:00",
-      "source_date": "2026-08-28T08:22:22+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/lens-installation-rhythmic-timber-slats-kizhi-historic-churches-design-wood-home/",
-      "title": "lens installation uses rhythmic timber slats to frame island’s historic churches",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-28T11:18:48.298784+00:00",
-      "source_date": "2026-08-27T18:10:01+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1183936/autocamp-sequoia-waechter-architecture",
-      "title": "Autocamp Sequoia / Waechter Architecture",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-28T11:18:48.672841+00:00",
-      "source_date": "2026-08-28T12:00:00+00:00",
-      "full_text": false
-    },
-    {
-      "url": "https://www.designboom.com/art/do-ho-suh-four-decades-home-memory-migration-mmca-seoul-retrospective/",
-      "title": "do ho suh maps four decades of home, memory, and migration at MMCA seoul retrospective",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-28T11:18:49.605148+00:00",
-      "source_date": "2026-08-28T07:45:33+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1184088/estancia-el-terron-zhu-zhai-santiago-bertotti",
-      "title": "Estancia El Terrón 住宅 / Santiago Bertotti",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-28T11:18:50.159928+00:00",
-      "source_date": "2026-08-28T15:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/27-square-meter-steel-timber-pavilion-chiang-mai-thailand/",
-      "title": "清迈27平方米的钢木结构展馆是为了抵御洪水而建造的",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-27T09:37:04.581798+00:00",
-      "source_date": "2026-08-27T07:17:04+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/my-archischool-winners-international-youth-archidesign-competition-2026/",
-      "title": "my archischool 公布 2026 年国际青年 ARCHIDESIGN 竞赛获奖者",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-27T09:37:06.107951+00:00",
-      "source_date": "2026-08-26T10:00:39+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/readers/ryo-yamada-in-vitro-zero-metre-above-sea-level-installation-summerhall-arts/",
-      "title": "山田亮 (Ryo yamada) 在 2026 年爱丁堡艺术节上的海平面装置预测上升",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-27T09:37:06.850289+00:00",
-      "source_date": "2026-08-26T09:00:31+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/takaaki-fuji-yuko-fuji-japanese-home-dismantled-circularity-cabin/",
-      "title": "takaaki fuji + yuko fuji 建造的日本住宅将被拆除并与居民一起搬迁",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-27T09:37:07.835885+00:00",
-      "source_date": "2026-08-26T15:55:03+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/it/6455167.html",
-      "title": "诺基亚：从2500亿到72亿，全球手机之王如何被时代抛弃",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-27T09:37:07.835935+00:00",
-      "source_date": "2026-08-27T07:29:02+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1183975/pelli-clarke-and-partners-city-tower-one-and-dubai-city-life-under-the-lens-of-ahmad-alnaji",
-      "title": "艾哈迈德·阿尔纳吉 (Ahmad Alnaji) 镜头下的 Pelli Clarke & Partners 城市塔一号和迪拜城市景观",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-27T09:37:10.800484+00:00",
-      "source_date": "2026-08-26T05:30:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/luca-fontana-gives-vancouvers-timber-factory-a-roof-you-can-walk-on/",
-      "title": "卢卡丰塔纳将温哥华的一家木材工厂变成了适合步行的屋顶景观",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-27T09:37:11.731695+00:00",
-      "source_date": "2026-08-26T15:33:56+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1184022/call-for-proposals-ii-experimental-research-project-at-monitor-p-casa-dellarchitettura-of-rome",
-      "title": "提案征集 II：罗马 Casa dell’Architettura Monitor P 实验研究项目",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-27T09:37:12.607864+00:00",
-      "source_date": "2026-08-26T09:05:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6455170.html",
-      "title": "单人手搓9款AI产品、多次获得苹果推荐，上海这家一人初创公司藏不住了？",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-27T09:37:12.607914+00:00",
-      "source_date": "2026-08-27T07:30:12+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6455456.html",
-      "title": "对谈前剪映负责人KiKi：「All in One」是个伪命题，创业别用AI新瓶装旧酒",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-27T09:37:12.607945+00:00",
-      "source_date": "2026-08-27T08:07:06+00:00",
       "full_text": true
     }
   ]
