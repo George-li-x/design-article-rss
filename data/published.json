@@ -2,6 +2,186 @@
   "retention_days": 180,
   "articles": [
     {
+      "url": "https://www.woshipm.com/chuangye/6510572.html",
+      "title": "微软 AI 产品负责人谈 AGI 虚无主义：软件创始人做对了一切，还是输了",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-15T19:28:31.616373+00:00",
+      "source_date": "2026-12-15T08:05:03+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6510510.html",
+      "title": "我用 GPT-Astra 6.3 复刻复杂 UI 与可编辑 SVG，1:1 还原还带交互！(附 4 个实操案例)",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-15T19:28:31.616411+00:00",
+      "source_date": "2026-12-15T07:12:15+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/14/hisenses-32-inch-4k-screen-on-wheels-moves-the-tv-around-the-house/?utm_source=rss&utm_medium=rss&utm_campaign=hisenses-32-inch-4k-screen-on-wheels-moves-the-tv-around-the-house",
+      "title": "海信 32 英寸带轮子 4K 屏幕可让电视在房子里移动",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-15T19:30:06.337263+00:00",
+      "source_date": "2026-12-15T01:30:14+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/15/onion-skins-become-lampshades-without-losing-their-natural-texture/?utm_source=rss&utm_medium=rss&utm_campaign=onion-skins-become-lampshades-without-losing-their-natural-texture",
+      "title": "洋葱皮成为灯罩而不失其自然质感",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-15T19:32:00.562338+00:00",
+      "source_date": "2026-12-15T10:15:37+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/14/vivo-and-godox-made-a-detachable-xenon-flash-for-your-phone/?utm_source=rss&utm_medium=rss&utm_campaign=vivo-and-godox-made-a-detachable-xenon-flash-for-your-phone",
+      "title": "Vivo and Godox made a detachable xenon flash for your phone",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-15T19:34:14.957878+00:00",
+      "source_date": "2026-12-14T20:20:52+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/pmd/6510558.html",
+      "title": "用 AI 裁掉全部产品经理后，他们又开始招人了",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-15T19:34:14.957929+00:00",
+      "source_date": "2026-12-15T07:56:02+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@raihanirsyad2008/sembako-murah-yang-terhalang-rasa-ragu-5271099a934e?source=rss------user_experience-5",
+      "title": "Sembako Murah yang Terhalang Rasa Ragu",
+      "source": "Medium · User Experience",
+      "language": "en",
+      "published_at": "2026-12-15T19:40:19.707533+00:00",
+      "source_date": "2026-12-15T13:45:48+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/14/you-can-buy-gta-6s-snap-gun-on-amazon-just-not-in-the-us/?utm_source=rss&utm_medium=rss&utm_campaign=you-can-buy-gta-6s-snap-gun-on-amazon-just-not-in-the-us",
+      "title": "You Can Buy GTA 6’s Snap Gun on Amazon. Just Not in the US.",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-15T19:41:36.473570+00:00",
+      "source_date": "2026-12-15T02:45:48+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/14/clock-hands-become-moving-art-without-losing-track-of-time/?utm_source=rss&utm_medium=rss&utm_campaign=clock-hands-become-moving-art-without-losing-track-of-time",
+      "title": "Clock Hands Become Moving Art Without Losing Track of Time",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-15T19:43:31.548029+00:00",
+      "source_date": "2026-12-14T22:30:52+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@kartik.productinsights/how-we-increased-play-attempts-by-15-by-finding-a-hidden-ux-bottleneck-c2505c66c2f1?source=rss------user_experience-5",
+      "title": "How We Increased Play Attempts by 15% by Finding a Hidden UX Bottleneck",
+      "source": "Medium · User Experience",
+      "language": "en",
+      "published_at": "2026-12-15T19:45:26.714010+00:00",
+      "source_date": "2026-12-15T17:04:46+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6510494.html",
+      "title": "DeepSeek-V4.1-Flash-1214 来了，由英伟达和昇腾 950DT 联合训练",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-15T19:45:26.714062+00:00",
+      "source_date": "2026-12-15T06:15:36+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/marketing/6510501.html",
+      "title": "JTBD的前世今生",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-15T19:45:26.714089+00:00",
+      "source_date": "2026-12-15T06:17:18+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/share/6510582.html",
+      "title": "实体生意赚钱的核心：前端抓流量，后端赚利润",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-15T19:45:26.714111+00:00",
+      "source_date": "2026-12-15T08:30:41+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@Andrew.GibsonMPE/plain-or-printed-packaging-film-start-with-your-product-ccce64324e46?source=rss------product_design-5",
+      "title": "Plain or Printed Packaging Film? Start With Your Product",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-12-15T19:46:44.343976+00:00",
+      "source_date": "2026-12-15T16:50:44+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6510566.html",
+      "title": "26倍提速接管键鼠，OpenAI发布 Skydive让ChatGPT实时操作电脑",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-15T19:46:44.344026+00:00",
+      "source_date": "2026-12-15T07:58:58+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6510809.html",
+      "title": "拆解腾讯WorkBuddy：AI Agent 背后的企业级AICC可信机密计算推理实践",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-15T19:46:44.344053+00:00",
+      "source_date": "2026-12-15T12:30:10+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/15/easier-vinyl-setup-without-the-boxy-base-rega-replay-turntable/?utm_source=rss&utm_medium=rss&utm_campaign=easier-vinyl-setup-without-the-boxy-base-rega-replay-turntable",
+      "title": "Easier Vinyl Setup Without the Boxy Base: Rega Replay Turntable",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-15T19:48:20.192922+00:00",
+      "source_date": "2026-12-15T09:15:35+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston",
+      "title": "Apple begins shipping Mac Minis assembled in Houston",
+      "source": "The Verge Design",
+      "language": "en",
+      "published_at": "2026-12-15T19:48:58.540683+00:00",
+      "source_date": "2026-12-15T14:27:48+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.fastcompany.com/91574333/designing-for-the-edges-improves-the-center?utm_source=postup&utm_medium=email&utm_campaign=design&position=12&partner=newsletter&campaign_date=12152026",
+      "title": "Designing for the edges improves the center",
+      "source": "Fast Company Design",
+      "language": "en",
+      "published_at": "2026-12-15T19:49:36.706044+00:00",
+      "source_date": "2026-07-17T12:00:00+00:00",
+      "full_text": false
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "source": "The Verge Design",
+      "language": "en",
+      "published_at": "2026-12-15T19:50:14.924795+00:00",
+      "source_date": "2026-12-15T16:46:04+00:00",
+      "full_text": true
+    },
+    {
       "url": "https://www.woshipm.com/ai/6510186.html",
       "title": "千问办公上线「应用」与开放平台：当软件边界消融，阿里想建一个企业级 Agent OS",
       "source": "人人都是产品经理",
@@ -17819,186 +17999,6 @@
       "language": "en",
       "published_at": "2026-08-29T07:00:36.101239+00:00",
       "source_date": "2026-08-28T07:30:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.nngroup.com/articles/ai-empathy-mapping/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "title": "AI Can't Replace Real Research in Empathy Mapping",
-      "source": "Nielsen Norman Group",
-      "language": "en",
-      "published_at": "2026-08-29T07:00:39.177933+00:00",
-      "source_date": "2026-08-28T17:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1184135/tomaz-building-ideia1",
-      "title": "Tomaz Building / IDEIA1",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-29T07:00:40.257337+00:00",
-      "source_date": "2026-08-28T13:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://smashingmagazine.com/2026/08/rethinking-data-visualisation-ux-approach-dashboards/",
-      "title": "Rethinking Data Visualisation: A UX Approach To Dashboards That Actually Drives Decisions",
-      "source": "Smashing Magazine",
-      "language": "en",
-      "published_at": "2026-08-29T07:00:44.902888+00:00",
-      "source_date": "2026-08-26T13:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/design/tato-architects-arc-tent-hammock-outdoor-shelter/",
-      "title": "tato architects suspends arc tent somewhere between a hammock and a campsite",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-29T07:00:45.961433+00:00",
-      "source_date": "2026-08-28T08:58:30+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/design/byunggwon-na-alit-lamp-ceramic-wood-light/",
-      "title": "byunggwon na’s ALIT lamp balances ceramic, wood and light in one quiet composition",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-29T07:00:47.173985+00:00",
-      "source_date": "2026-08-28T14:55:14+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1184123/latin-america-in-focus-this-month-in-architecture-environmental-design-social-infrastructure-and-practice",
-      "title": "Latin America in Focus: This Month in Architecture, Environmental Design, Social Infrastructure, and Practice",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-29T07:00:51.141622+00:00",
-      "source_date": "2026-08-28T06:30:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1184131/call-for-submissions-the-architecture-drawing-prize-2026",
-      "title": "Call for Submissions: The Architecture Drawing Prize 2026",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-29T07:00:52.199171+00:00",
-      "source_date": "2026-08-28T09:10:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1184113/building-the-future-6-unbuilt-research-centers-from-the-archdaily-community",
-      "title": "Building the Future: 6 Unbuilt Research Centers from the ArchDaily Community",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-29T07:00:54.018385+00:00",
-      "source_date": "2026-08-28T04:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6456417.html",
-      "title": "腾讯猛踩油门，混元追赶的127天",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-29T07:00:54.018432+00:00",
-      "source_date": "2026-08-29T02:41:41+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1184127/venturous-design-practice-research-futures-in-architecture-and-urban-design",
-      "title": "VENTUROUS: Design Practice Research Futures in Architecture & Urban Design",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-29T07:00:55.113482+00:00",
-      "source_date": "2026-08-28T09:05:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://medium.com/@dashmeghna/why-continue-watching-is-one-of-the-best-product-features-ca253469b8ca?source=rss------user_experience-5",
-      "title": "Why “Continue Watching” Is One of the Best Product Features",
-      "source": "Medium · User Experience",
-      "language": "en",
-      "published_at": "2026-08-29T07:00:57.410626+00:00",
-      "source_date": "2026-08-28T15:02:23+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1184145/sergipe-gong-yu-terra-arquitetura",
-      "title": "Sergipe 公寓 / Terra Arquitetura",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-29T07:00:58.043581+00:00",
-      "source_date": "2026-08-29T13:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6455491.html",
-      "title": "从砍掉Sora到等待AI的iPhone时刻：奥特曼复盘OpenAI的算力取舍、产品转折与未来",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-29T07:00:58.043628+00:00",
-      "source_date": "2026-08-29T01:39:25+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1184137/tuo-ma-si-da-sha-ideia1",
-      "title": "托马斯大厦 / IDEIA1",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-29T07:00:58.043649+00:00",
-      "source_date": "2026-08-28T13:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1184134/jing-sai-zheng-ji-2026nian-jian-zhu-hui-tu-jiang",
-      "title": "竞赛征集：2026年建筑绘图奖",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-29T07:00:58.043667+00:00",
-      "source_date": "2026-08-28T09:10:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://medium.com/@naturalindomebel/interior-furniture-jogja-bb774f498cf0?source=rss------design-5",
-      "title": "Interior Furniture Jogja",
-      "source": "Medium · Design",
-      "language": "en",
-      "published_at": "2026-08-29T07:01:01.103299+00:00",
-      "source_date": "2026-08-28T22:57:45+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/design/twelve-tanks-dripping-aqueduct-water-loss-mies-van-der-rohe-barcelona-pavilion-plou-prou-cierto-estudio-h3o-architects-metronom/",
-      "title": "twelve tanks and dripping aqueduct trace water loss at mies van der rohe barcelona pavilion",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-28T11:18:40.334177+00:00",
-      "source_date": "2026-08-27T14:30:06+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1184043/the-opening-of-powerhouse-parramatta-and-an-new-open-source-app-for-geolocated-reports-this-weeks-review",
-      "title": "The Opening of Powerhouse Parramatta and a New Open-Source App for Geolocated Reports: This Week’s Review",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-28T11:18:43.718342+00:00",
-      "source_date": "2026-08-27T05:30:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/technology/quail-green-rose-gold-spyker-c8-preliator-xxv-monterey/",
-      "title": "quail green and rose gold frame the obsessive details of spyker’s C8 preliator XXV",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-28T11:18:44.805240+00:00",
-      "source_date": "2026-08-27T16:44:14+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/technology/lassie-robot-dog-quadrupedal-mobility-soft-removable-knitted-suit/",
-      "title": "lassie robot dog pairs quadrupedal mobility with a soft removable knitted suit",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-28T11:18:45.631213+00:00",
-      "source_date": "2026-08-28T06:15:10+00:00",
       "full_text": true
     }
   ]
