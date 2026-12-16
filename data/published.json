@@ -2,6 +2,186 @@
   "retention_days": 180,
   "articles": [
     {
+      "url": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3?source=rss----138adf9c44c---4",
+      "title": "人机交互人工智能需要的不仅仅是“批准”按钮",
+      "source": "UX Collective",
+      "language": "en",
+      "published_at": "2026-12-16T11:42:52.842240+00:00",
+      "source_date": "2026-12-15T23:04:51+00:00",
+      "full_text": false
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/16/bubbly-lamps-detachable-bulbs-spread-light-without-extra-lamps/?utm_source=rss&utm_medium=rss&utm_campaign=bubbly-lamps-detachable-bulbs-spread-light-without-extra-lamps",
+      "title": "气泡灯的可拆卸灯泡无需额外的灯即可传播光线",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-16T11:44:28.852533+00:00",
+      "source_date": "2026-12-16T11:07:29+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675?source=rss----138adf9c44c---4",
+      "title": "GTA 6 以及人工智能无法设计的东西",
+      "source": "UX Collective",
+      "language": "en",
+      "published_at": "2026-12-16T11:45:07.477549+00:00",
+      "source_date": "2026-12-15T23:04:40+00:00",
+      "full_text": false
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/15/this-lego-backstreet-boys-build-is-a-love-letter-to-millennium-and-the-y2k-era/?utm_source=rss&utm_medium=rss&utm_campaign=this-lego-backstreet-boys-build-is-a-love-letter-to-millennium-and-the-y2k-era",
+      "title": "这款乐高后街男孩拼搭作品是一封写给千禧年和千禧年时代的情书",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-16T11:47:41.265093+00:00",
+      "source_date": "2026-12-15T21:30:30+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/16/this-compact-huion-drawing-display-keeps-your-keyboard-from-interrupting-your-art/?utm_source=rss&utm_medium=rss&utm_campaign=this-compact-huion-drawing-display-keeps-your-keyboard-from-interrupting-your-art",
+      "title": "这款紧凑型 Huion 绘图显示器可防止键盘干扰您的艺术创作",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-16T11:49:16.226340+00:00",
+      "source_date": "2026-12-16T09:15:19+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@charislow/why-we-should-start-thinking-like-service-designers-cabb98207821?source=rss------product_design-5",
+      "title": "为什么我们应该开始像服务设计师一样思考",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-12-16T11:51:11.886072+00:00",
+      "source_date": "2026-12-16T09:05:57+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/15/the-huawei-pura-x-max-beat-apple-and-samsung-to-the-wide-foldable-now-its-going-global/?utm_source=rss&utm_medium=rss&utm_campaign=the-huawei-pura-x-max-beat-apple-and-samsung-to-the-wide-foldable-now-its-going-global",
+      "title": "华为 Pura X Max 在宽折叠方面击败了苹果和三星。现在它正在走向全球",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-16T11:53:06.903338+00:00",
+      "source_date": "2026-12-15T22:30:00+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/16/these-clear-stamp-charms-take-some-guesswork-out-of-decorating-your-notebook/?utm_source=rss&utm_medium=rss&utm_campaign=these-clear-stamp-charms-take-some-guesswork-out-of-decorating-your-notebook",
+      "title": "这些清晰的邮票吊饰让您在装饰笔记本时无需猜测",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-16T11:54:42.656291+00:00",
+      "source_date": "2026-12-16T10:15:19+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6511452.html",
+      "title": "腾讯刚关，百度也要关了？？",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-16T11:54:42.656330+00:00",
+      "source_date": "2026-12-16T09:22:50+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6511349.html",
+      "title": "35岁离开大厂，不会写代码的他，用 AI 做了款一元的 App",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-16T11:54:42.656351+00:00",
+      "source_date": "2026-12-16T08:07:27+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/15/this-69-keychain-camera-has-an-8mp-sensor-and-six-snap-on-lenses-including-a-fisheye/?utm_source=rss&utm_medium=rss&utm_campaign=this-69-keychain-camera-has-an-8mp-sensor-and-six-snap-on-lenses-including-a-fisheye",
+      "title": "这款售价 69 美元的钥匙扣相机配有 8MP 传感器和六个卡扣式镜头，其中包括一个鱼眼镜头",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-16T11:56:37.850193+00:00",
+      "source_date": "2026-12-16T02:45:40+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6511580.html",
+      "title": "模型够聪明了，Agent 为什么还在答错数？",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-16T11:56:37.850235+00:00",
+      "source_date": "2026-12-16T10:51:09+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/share/6511207.html",
+      "title": "国家统计局：即时配送平台交易额猛增17.1%，说明了什么？",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-16T11:56:37.850256+00:00",
+      "source_date": "2026-12-16T09:55:12+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/share/6511201.html",
+      "title": "即时零售不是懒人经济，是“等不了经济”！",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-16T11:56:37.850276+00:00",
+      "source_date": "2026-12-16T07:55:19+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6511102.html",
+      "title": "实测OpenAI Skydive，个人电脑四十年的键鼠时代，昨天开始退场了。",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-16T11:56:37.850295+00:00",
+      "source_date": "2026-12-16T07:26:10+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@kshitij_25604/why-ai-pilots-stall-after-the-pilot-5f008a2195e9?source=rss------product_design-5",
+      "title": "为什么人工智能飞行员会在飞行员之后失速",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-12-16T11:57:15.970665+00:00",
+      "source_date": "2026-12-16T10:33:53+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6511113.html",
+      "title": "手把手教你用DeepSeek Harness搭本地量化系统，小白也能玩量化了！",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-16T11:57:15.970702+00:00",
+      "source_date": "2026-12-16T07:46:42+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6511406.html",
+      "title": "RSI 时代下 Agent 架构选型与调优的思考、经验、方法论",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-16T11:57:15.970725+00:00",
+      "source_date": "2026-12-16T08:18:13+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/15/5-tools-for-a-one-box-camp-kitchen/?utm_source=rss&utm_medium=rss&utm_campaign=5-tools-for-a-one-box-camp-kitchen",
+      "title": "打造一站式营地厨房的 5 种工具",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-16T11:59:30.210984+00:00",
+      "source_date": "2026-12-16T00:30:51+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.fastcompany.com/91574333/designing-for-the-edges-improves-the-center?utm_source=postup&utm_medium=email&utm_campaign=design&position=13&partner=newsletter&campaign_date=12162026",
+      "title": "边缘设计改善了中心",
+      "source": "Fast Company Design",
+      "language": "en",
+      "published_at": "2026-12-16T12:00:08.780123+00:00",
+      "source_date": "2026-07-17T12:00:00+00:00",
+      "full_text": false
+    },
+    {
       "url": "https://www.woshipm.com/chuangye/6510572.html",
       "title": "微软 AI 产品负责人谈 AGI 虚无主义：软件创始人做对了一切，还是输了",
       "source": "人人都是产品经理",
@@ -17819,186 +17999,6 @@
       "language": "zh",
       "published_at": "2026-08-31T05:27:29.097095+00:00",
       "source_date": "2026-08-31T06:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1184066/ripples-becoming-everyday-ground-tjad-original-design-studio",
-      "title": "Ripples Becoming Everyday Ground / TJAD Original Design Studio",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-31T05:27:31.038613+00:00",
-      "source_date": "2026-08-30T02:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1183710/public-library-in-choszczowka-ambient",
-      "title": "Public Library in Choszczówka / Ambient",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-31T05:27:32.192997+00:00",
-      "source_date": "2026-08-30T06:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/design/art-miniature-staircases-cooper-hewitt-design-museum/",
-      "title": "库珀休伊特设计博物馆的微型楼梯艺术",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-30T05:19:30.405708+00:00",
-      "source_date": "2026-08-29T20:35:52+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/design/sculptural-table-lamps-3d-printing-graphic-geometry-saturated-color-charlie-firth-colorful-rebellion/",
-      "title": "雕塑台灯结合了 3D 打印、图形几何和饱和色彩",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-30T05:19:32.243155+00:00",
-      "source_date": "2026-08-29T02:10:04+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6453549.html",
-      "title": "从 Sora 退场到实时交互，AI视频产品如何走向真实场景",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-30T05:19:32.243202+00:00",
-      "source_date": "2026-08-30T03:48:01+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://medium.com/@darkpiodos/20-the-ultimate-ui-ux-designers-toolkit-60-free-web-resources-for-every-stage-of-design-bbff3dbb2d63?source=rss------product_design-5",
-      "title": "20 — 终极 UI/UX 设计师工具包：适用于设计各个阶段的 60 个免费 Web 资源",
-      "source": "Medium · Product Design",
-      "language": "en",
-      "published_at": "2026-08-30T05:19:39.053676+00:00",
-      "source_date": "2026-08-30T05:10:45+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6456450.html",
-      "title": "为什么大厂都在补 Harness？Agent 的竞争正在从模型转向运行时",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-30T05:19:39.053730+00:00",
-      "source_date": "2026-08-29T08:56:18+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/icon-construction-system-3d-print-home-modes-habitation/",
-      "title": "ICON 使用一种建筑系统 3D 打印截然不同的家居理念",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-30T05:19:46.362691+00:00",
-      "source_date": "2026-08-29T07:45:24+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1183945/lpp-rice-bran-oil-refinery-phtaa",
-      "title": "LPP 米糠油精炼厂 / PHTAA",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-30T05:19:48.356749+00:00",
-      "source_date": "2026-08-29T17:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://medium.com/@darkpiodos/21-365-days-of-pixels-the-ultimate-daily-web-design-log-1cee884ee25d?source=rss------product_design-5",
-      "title": "21 — 365 天的像素：终极每日网页设计日志",
-      "source": "Medium · Product Design",
-      "language": "en",
-      "published_at": "2026-08-30T05:19:52.613196+00:00",
-      "source_date": "2026-08-30T05:10:54+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1184059/loto-zhu-zhai-ezequiel-farca-studio",
-      "title": "Loto House / Ezequiel Farca Studio",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-30T05:19:53.620456+00:00",
-      "source_date": "2026-08-29T16:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1184126/ju-jiao-la-ding-mei-zhou-ben-yue-jian-zhu-huan-jing-she-ji-she-hui-ji-chu-she-shi-yu-shi-jian",
-      "title": "聚焦拉丁美洲：本月建筑、环境设计、社会基础设施与实践",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-30T05:19:53.620500+00:00",
-      "source_date": "2026-08-28T06:30:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1184056/ao-li-ao-si-jiao-yi-zhong-xin-da-lou-gai-zao-oscar-escuder-arquitectura",
-      "title": "奥里奥斯交易中心大楼改造 / Oscar Escuder Arquitectura",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-30T05:19:53.620526+00:00",
-      "source_date": "2026-08-29T11:00:00+00:00",
-      "full_text": false
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1183761/choszczowka-gong-gong-tu-shu-guan-ambient",
-      "title": "Choszczówka 公共图书馆 / Ambient",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-08-30T05:19:53.620549+00:00",
-      "source_date": "2026-08-30T06:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://medium.com/@naturalindomebel/furniture-interior-hpl-cb7e383f93c3?source=rss------design-5",
-      "title": "家具内饰HPL",
-      "source": "Medium · Design",
-      "language": "en",
-      "published_at": "2026-08-30T05:20:07.720852+00:00",
-      "source_date": "2026-08-30T02:26:41+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1184112/the-round-whitehorse-centre-kerstin-thompson-architects-plus-bkk-architects",
-      "title": "圆形白马中心 / Kerstin Thompson Architects + BKK Architects",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-30T05:20:09.325498+00:00",
-      "source_date": "2026-08-29T21:00:00+00:00",
-      "full_text": false
-    },
-    {
-      "url": "https://www.nngroup.com/articles/ai-ux-debt/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "title": "The Custodial Era of UX: Cleaning Up After AI",
-      "source": "Nielsen Norman Group",
-      "language": "en",
-      "published_at": "2026-08-29T07:00:30.388416+00:00",
-      "source_date": "2026-08-28T17:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/it/6453574.html",
-      "title": "从人形概念到咖啡机器人，具身智能如何跨过商业化鸿沟",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-08-29T07:00:30.388466+00:00",
-      "source_date": "2026-08-29T01:53:29+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/mamuli-georgian-culture-traditions-layered-restaurant-interior-soia-design/",
-      "title": "mamuli translates georgian culture and traditions into layered restaurant interior",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-08-29T07:00:32.412561+00:00",
-      "source_date": "2026-08-28T14:30:48+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1184102/lina-bo-bardi-and-popular-making-craft-and-accessibility-in-design",
-      "title": "Lina Bo Bardi and Popular Making: Craft and Accessibility in Design",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-08-29T07:00:36.101239+00:00",
-      "source_date": "2026-08-28T07:30:00+00:00",
       "full_text": true
     }
   ]
