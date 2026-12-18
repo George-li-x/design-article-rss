@@ -2,6 +2,186 @@
   "retention_days": 180,
   "articles": [
     {
+      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "title": "Vibe 编码的可访问性债务",
+      "source": "Smashing Magazine",
+      "language": "en",
+      "published_at": "2026-12-18T05:12:16.785318+00:00",
+      "source_date": "2026-12-17T08:00:00+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6511107.html",
+      "title": "DeepSeek Harness会不会是下一代系统的底座?",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-18T05:12:16.785360+00:00",
+      "source_date": "2026-12-18T03:42:21+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6512179.html",
+      "title": "智能体「决策参与度模型」·认知篇",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-18T05:12:16.785377+00:00",
+      "source_date": "2026-12-18T02:43:57+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/17/a-wheelchair-aims-to-take-stairs-without-a-ramp/?utm_source=rss&utm_medium=rss&utm_campaign=a-wheelchair-aims-to-take-stairs-without-a-ramp",
+      "title": "轮椅的目的是在没有坡道的情况下爬楼梯",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-18T05:14:11.843522+00:00",
+      "source_date": "2026-12-17T22:30:09+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/17/this-water-tanks-built-in-stand-makes-campsite-hydration-surprisingly-effortless/?utm_source=rss&utm_medium=rss&utm_campaign=this-water-tanks-built-in-stand-makes-campsite-hydration-surprisingly-effortless",
+      "title": "这款水箱的内置支架让露营地补水变得异常轻松",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-18T05:15:47.539462+00:00",
+      "source_date": "2026-12-18T00:30:47+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/17/even-realities-g2-smart-glasses-have-a-new-job-helping-007/?utm_source=rss&utm_medium=rss&utm_campaign=even-realities-g2-smart-glasses-have-a-new-job-helping-007",
+      "title": "Even Realities 的 G2 智能眼镜有了新工作：帮助 007",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-18T05:17:04.553052+00:00",
+      "source_date": "2026-12-17T20:20:43+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/17/samsungs-leaked-upcoming-phone-gets-a-hot-swap-battery-and-10-years-of-security-updates/?utm_source=rss&utm_medium=rss&utm_campaign=samsungs-leaked-upcoming-phone-gets-a-hot-swap-battery-and-10-years-of-security-updates",
+      "title": "三星即将推出的手机配备热插拔电池和 10 年安全更新",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-18T05:18:39.943809+00:00",
+      "source_date": "2026-12-17T21:30:33+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@KavyaSingh29/why-minimalist-design-works-in-multiplier-based-games-b89b77b6433e?source=rss------user_experience-5",
+      "title": "为什么极简设计适用于基于乘数的游戏",
+      "source": "Medium · User Experience",
+      "language": "en",
+      "published_at": "2026-12-18T05:20:15.273133+00:00",
+      "source_date": "2026-12-18T04:51:48+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/evaluating/6512453.html",
+      "title": "这个社交 App，像极了当年的「漂流瓶」",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-18T05:20:15.273165+00:00",
+      "source_date": "2026-12-18T02:45:47+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@adriameira/a-resident-first-nyc-311-open-data-explorer-d012cab972ea?source=rss------product_design-5",
+      "title": "居民优先的 NYC 311 开放数据浏览器",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-12-18T05:21:31.731370+00:00",
+      "source_date": "2026-12-18T02:02:50+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/share/6512337.html",
+      "title": "京东做了一个“云游咚咚”App，为交通出行类工具",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-18T05:21:31.731400+00:00",
+      "source_date": "2026-12-18T02:48:40+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6512331.html",
+      "title": "Coze 是真的没了，那我们还要学工作流吗？",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-18T05:21:31.731418+00:00",
+      "source_date": "2026-12-18T02:46:46+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6512343.html",
+      "title": "法天使常金光：法务AI，如何从能用到敢用？",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-18T05:21:31.731432+00:00",
+      "source_date": "2026-12-18T02:56:06+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/17/microlinos-tiny-electric-suv-can-turn-into-a-pickup-a-buggy-or-a-convertible/?utm_source=rss&utm_medium=rss&utm_campaign=microlinos-tiny-electric-suv-can-turn-into-a-pickup-a-buggy-or-a-convertible",
+      "title": "Microlino 的小型电动 SUV 可以变成皮卡、越野车或敞篷车",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-18T05:23:08.550730+00:00",
+      "source_date": "2026-12-17T23:30:46+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/17/this-phone-mounted-fan-concept-flips-open-to-keep-your-hands-free/?utm_source=rss&utm_medium=rss&utm_campaign=this-phone-mounted-fan-concept-flips-open-to-keep-your-hands-free",
+      "title": "这款手机风扇概念可翻转打开以解放双手",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-18T05:24:44.188517+00:00",
+      "source_date": "2026-12-17T10:15:50+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/17/this-heart-shaped-lounge-chair-concept-comes-apart-when-its-time-to-move/?utm_source=rss&utm_medium=rss&utm_campaign=this-heart-shaped-lounge-chair-concept-comes-apart-when-its-time-to-move",
+      "title": "当需要移动时，这款心形休闲椅的概念就会散开",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-18T05:26:19.615987+00:00",
+      "source_date": "2026-12-17T09:15:57+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6512352.html",
+      "title": "我找到了多Agent互相派活儿的完美方式，并开源这个Skill",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-18T05:26:19.616021+00:00",
+      "source_date": "2026-12-18T03:05:08+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6512365.html",
+      "title": "WorkBuddy新版发布，新增的9个贴心功能，好用到爆",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-18T05:26:19.616036+00:00",
+      "source_date": "2026-12-18T02:57:15+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/17/vivo-v80-review-a-7200-mah-battery-stands-out-in-an-otherwise-modest-upgrade/?utm_source=rss&utm_medium=rss&utm_campaign=vivo-v80-review-a-7200-mah-battery-stands-out-in-an-otherwise-modest-upgrade",
+      "title": "Vivo V80 评测：7,200 mAh 电池在适度升级中脱颖而出",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-18T05:33:02.215741+00:00",
+      "source_date": "2026-12-17T16:20:42+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/17/5-best-japanese-minimal-gifts-of-december-2026/?utm_source=rss&utm_medium=rss&utm_campaign=5-best-japanese-minimal-gifts-of-december-2026",
+      "title": "2026 年 12 月 5 件最佳日本简约礼物",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-18T05:35:17.142092+00:00",
+      "source_date": "2026-12-17T12:40:46+00:00",
+      "full_text": true
+    },
+    {
       "url": "https://www.woshipm.com/share/6511754.html",
       "title": "十年前优秀的 UI 作品集，放到今天可能连初筛都过不了",
       "source": "人人都是产品经理",
@@ -17819,186 +17999,6 @@
       "language": "zh",
       "published_at": "2026-09-03T04:19:13.952113+00:00",
       "source_date": "2026-09-02T15:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/3d-printed-concrete-cork-36-student-homes-denmark-skovsporet-saga-space-architects-ms-plus-arkitekter/",
-      "title": "3D 打印混凝土和软木形状的丹麦 36 栋学生住宅",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-02T04:24:34.385638+00:00",
-      "source_date": "2026-09-02T02:10:52+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/mvrdv-colorful-woma-housing-fornasetti-miami-wynwood-uribe-schwarzkopf/",
-      "title": "MVRDV 将在迈阿密 Fornasetti 马赛克广场周围堆叠色彩缤纷的 WOMA 住房",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-02T04:24:36.997796+00:00",
-      "source_date": "2026-09-01T15:22:18+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/kengo-kuma-andree-putman-lifetime-achievement-award-2027-createurs-design-awards/",
-      "title": "隈研吾荣获 2027 年安德烈·普特曼终身成就奖",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-02T04:24:38.815187+00:00",
-      "source_date": "2026-09-01T07:00:14+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/art/exhibition-radar-september-2026/",
-      "title": "设计邦雷达：今年九月在世界各地举办的展览",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-02T04:24:51.876990+00:00",
-      "source_date": "2026-09-01T06:15:27+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://uxdesign.cc/what-minority-report-got-right-about-ai-45b9f1106431?source=rss----138adf9c44c---4",
-      "title": "《少数派报告》关于人工智能的正确说法是什么",
-      "source": "UX Collective",
-      "language": "en",
-      "published_at": "2026-09-02T04:24:53.017856+00:00",
-      "source_date": "2026-09-01T22:16:54+00:00",
-      "full_text": false
-    },
-    {
-      "url": "https://www.designboom.com/design/concrete-firebrick-steel-community-oven-alpine-landscape-studio-carraldo-backdirwas-5/",
-      "title": "高山景观中的混凝土、耐火砖和钢制社区烤箱",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-02T04:24:55.556567+00:00",
-      "source_date": "2026-09-01T16:05:05+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6458312.html",
-      "title": "marketingskills：一套 Markdown 文件，让 AI 编码智能体变成半个 CMO",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-09-02T04:24:55.556606+00:00",
-      "source_date": "2026-09-01T12:27:32+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/share/6458308.html",
-      "title": "Penpot UI/UX Design 拆解：把设计判断力塞进 MCP 工具链",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-09-02T04:24:55.556631+00:00",
-      "source_date": "2026-09-01T12:13:21+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/chuangye/6457112.html",
-      "title": "20岁大学生在 TikTok 评论区发现一个焦虑，做出月入10万美元的 AI App",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-09-02T04:24:55.556655+00:00",
-      "source_date": "2026-09-02T03:40:35+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1184308/2026-in-situ-da-hui-plus-caa-hui-yuan-da-hui",
-      "title": "2026 in:situ 大会 + CAA 会员大会",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-09-02T04:24:55.556675+00:00",
-      "source_date": "2026-09-01T09:05:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1184229/lighthouse-zhu-zhai-architecture-discipline",
-      "title": "灯塔住宅/建筑学科",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-09-02T04:24:57.765953+00:00",
-      "source_date": "2026-09-01T14:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1184243/jian-shi-qi-zhi-jia-williamson-williamson",
-      "title": "监视器之家 / Williamson Williamson",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-09-02T04:24:57.765988+00:00",
-      "source_date": "2026-08-31T12:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1184355/vhlab-sessions-from-space-to-growth-design-as-a-retail-strategy",
-      "title": "VhLab 会议：“从空间到增长：设计作为零售策略”",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-09-02T04:25:00.139982+00:00",
-      "source_date": "2026-09-01T12:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/double-helix-stairs-wetland-xiang-architects-wuhan-observation-tower/",
-      "title": "双螺旋楼梯框架 翔建筑事务所的武汉瞭望塔内的湿地景观",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-02T04:25:01.281975+00:00",
-      "source_date": "2026-09-01T04:55:05+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/steel-layered-facade-1969-modernist-city-hall-czech-republic-prerov-atelier-gram/",
-      "title": "钢分层立面复兴了1969年捷克共和国现代主义市政厅",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-01T05:01:33.625759+00:00",
-      "source_date": "2026-09-01T02:10:54+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/space-animals-history/",
-      "title": "历史上建筑如何为动物腾出空间",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-01T05:01:39.534709+00:00",
-      "source_date": "2026-08-31T20:35:24+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/art/adn-forum-turns-madrid-pink-with-art-design-and-a-temporary-dry-port/",
-      "title": "ADN FÓRUM 通过艺术、设计和临时“陆港”将马德里变成粉红色",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-01T05:01:40.276004+00:00",
-      "source_date": "2026-08-31T08:45:49+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://uxdesign.cc/design-has-outgrown-the-traditional-designer-adbb657aa30a?source=rss----138adf9c44c---4",
-      "title": "设计已经超越了传统设计师",
-      "source": "UX Collective",
-      "language": "en",
-      "published_at": "2026-09-01T05:01:41.070689+00:00",
-      "source_date": "2026-08-31T15:56:24+00:00",
-      "full_text": false
-    },
-    {
-      "url": "https://uxdesign.cc/blank-pages-researcher-in-the-loop-designs-craft-crisis-7934ab0bc9cf?source=rss----138adf9c44c---4",
-      "title": "空白页、循环中的研究员、设计的工艺危机",
-      "source": "UX Collective",
-      "language": "en",
-      "published_at": "2026-09-01T05:01:42.116485+00:00",
-      "source_date": "2026-08-31T11:59:52+00:00",
-      "full_text": false
-    },
-    {
-      "url": "https://www.archdaily.com/1183895/house-of-monitors-williamson-williamson",
-      "title": "监控之家 / Williamson Williamson",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-09-01T05:01:43.793385+00:00",
-      "source_date": "2026-08-31T12:00:00+00:00",
       "full_text": true
     }
   ]
