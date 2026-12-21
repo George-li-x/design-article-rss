@@ -2,6 +2,186 @@
   "retention_days": 180,
   "articles": [
     {
+      "url": "https://www.woshipm.com/ai/6513707.html",
+      "title": "当AI能力越来越强，什么生意反而更值钱？",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-21T05:25:31.317809+00:00",
+      "source_date": "2026-12-21T03:27:56+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/share/6513790.html",
+      "title": "品牌焕新？为昨日打造的品牌，无法引领明天！",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-21T05:25:31.317840+00:00",
+      "source_date": "2026-12-21T02:52:13+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4",
+      "title": "The rules we cite but never read",
+      "source": "UX Collective",
+      "language": "en",
+      "published_at": "2026-12-21T05:26:07.854007+00:00",
+      "source_date": "2026-12-20T10:44:24+00:00",
+      "full_text": false
+    },
+    {
+      "url": "https://www.woshipm.com/ucd/6513761.html",
+      "title": "Apple 设计总监：如何把你的 AI 修炼成世界一流的设计师？",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-21T05:26:07.854060+00:00",
+      "source_date": "2026-12-21T02:33:37+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/20/your-samsung-tv-can-now-play-gta-vi-without-a-console/?utm_source=rss&utm_medium=rss&utm_campaign=your-samsung-tv-can-now-play-gta-vi-without-a-console",
+      "title": "Your Samsung TV can now play GTA VI without a console",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-21T05:27:26.320417+00:00",
+      "source_date": "2026-12-20T21:45:40+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@kanishkumar5555/hiring-managers-filter-out-90-of-ux-portfolios-in-5-seconds-heres-how-to-make-the-top-5-86f1f92fc282?source=rss------user_experience-5",
+      "title": "Hiring Managers Filter Out 90% of UX Portfolios in 5 Seconds. Here’s How to Make the Top 5%.",
+      "source": "Medium · User Experience",
+      "language": "en",
+      "published_at": "2026-12-21T05:29:02.368439+00:00",
+      "source_date": "2026-12-20T18:40:51+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/20/this-lego-buzz-aldrin-figure-has-a-tiny-neil-armstrong-reflection-hiding-inside-his-helmet/?utm_source=rss&utm_medium=rss&utm_campaign=this-lego-buzz-aldrin-figure-has-a-tiny-neil-armstrong-reflection-hiding-inside-his-helmet",
+      "title": "This LEGO Buzz Aldrin figure has a tiny Neil Armstrong reflection hiding inside his helmet",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-21T05:31:16.876597+00:00",
+      "source_date": "2026-12-20T18:20:38+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@mmakam/why-users-dont-read-your-interface-and-what-designers-should-do-instead-9a3a9f5b6096?source=rss------user_experience-5",
+      "title": "Why Users Don’t Read Your Interface (And What Designers Should Do Instead)",
+      "source": "Medium · User Experience",
+      "language": "en",
+      "published_at": "2026-12-21T05:34:09.921189+00:00",
+      "source_date": "2026-12-20T14:58:10+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6513614.html",
+      "title": "从一个 Token 的旅程，看懂 Kimi K3.1 Pro 的架构",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-21T05:34:09.921297+00:00",
+      "source_date": "2026-12-21T04:22:20+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@cryptech_dk/give-your-website-a-3d-companion-that-reacts-and-answers-questions-ecabd1a75671?source=rss------user_experience-5",
+      "title": "Give Your Website a 3D Companion That Reacts and Answers Questions",
+      "source": "Medium · User Experience",
+      "language": "en",
+      "published_at": "2026-12-21T05:35:07.451904+00:00",
+      "source_date": "2026-12-20T15:41:13+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/pd/6513777.html",
+      "title": "微信小程序怎么合规收钱？虚拟支付开通申请与接入全流程 SOP",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-21T05:35:07.451950+00:00",
+      "source_date": "2026-12-21T02:45:29+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/chuangye/6513771.html",
+      "title": "前美团民宿 CEO 创业，靠一只不会说话的 AI 蘑菇，做出了2000多万元的流水",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-21T05:35:07.451982+00:00",
+      "source_date": "2026-12-21T02:56:12+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/share/6513775.html",
+      "title": "那些年的 SaaS 创业者，今天怎么样了？",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-21T05:35:07.452008+00:00",
+      "source_date": "2026-12-21T02:57:37+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/20/5-best-japanese-designs-for-a-screen-free-break-in-december-2026/?utm_source=rss&utm_medium=rss&utm_campaign=5-best-japanese-designs-for-a-screen-free-break-in-december-2026",
+      "title": "5 Best Japanese Designs for a Screen-Free Break in December 2026",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-21T05:37:21.492120+00:00",
+      "source_date": "2026-12-20T12:40:57+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/chuangye/6513438.html",
+      "title": "万字盘点 AI 安全赛道：为什么说 2027 年最大的机会，藏在权限和认证里",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-21T05:37:21.492169+00:00",
+      "source_date": "2026-12-21T03:32:30+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@madebypixels3/7-product-demo-and-mockup-tools-for-indie-makers-in-2027-e72129a1a2cd?source=rss------product_design-5",
+      "title": "7 Product Demo and Mockup Tools for Indie Makers in 2027",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-12-21T05:38:57.632590+00:00",
+      "source_date": "2026-12-21T00:36:01+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@rannaparveen.1/how-artificial-intelligence-is-transforming-digital-marketing-in-2027-876909c22d26?source=rss------design-5",
+      "title": "How Artificial Intelligence Is Transforming Digital Marketing in 2027",
+      "source": "Medium · Design",
+      "language": "en",
+      "published_at": "2026-12-21T05:40:33.959694+00:00",
+      "source_date": "2026-12-21T05:00:08+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.fastcompany.com/91574333/designing-for-the-edges-improves-the-center?utm_source=postup&utm_medium=email&utm_campaign=design&position=14&partner=newsletter&campaign_date=12212026",
+      "title": "Designing for the edges improves the center",
+      "source": "Fast Company Design",
+      "language": "en",
+      "published_at": "2026-12-21T05:41:12.348020+00:00",
+      "source_date": "2026-07-17T12:00:00+00:00",
+      "full_text": false
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/20/this-window-mounted-air-purifier-brings-in-fresh-air-without-making-you-give-up-your-ac/?utm_source=rss&utm_medium=rss&utm_campaign=this-window-mounted-air-purifier-brings-in-fresh-air-without-making-you-give-up-your-ac",
+      "title": "This window-mounted air purifier brings in fresh air without making you give up your AC",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-21T05:43:07.692054+00:00",
+      "source_date": "2026-12-21T02:45:45+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/20/the-5-best-travel-grooming-tools-of-december-2026/?utm_source=rss&utm_medium=rss&utm_campaign=the-5-best-travel-grooming-tools-of-december-2026",
+      "title": "The 5 Best Travel Grooming Tools of December 2026",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-21T05:45:21.589205+00:00",
+      "source_date": "2026-12-21T00:30:50+00:00",
+      "full_text": true
+    },
+    {
       "url": "https://www.woshipm.com/share/6509556.html",
       "title": "鸿蒙电子书APP项目——鸿图阅读器开源啦",
       "source": "人人都是产品经理",
@@ -17819,186 +17999,6 @@
       "language": "en",
       "published_at": "2026-09-06T04:31:29.784560+00:00",
       "source_date": "2026-09-05T14:15:30+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/design/amsterdam-fashion-week-2026-design-highlights-performance/",
-      "title": "2026 年阿姆斯特丹时装周将这座城市变成设计和表演的舞台",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-06T04:31:30.943242+00:00",
-      "source_date": "2026-09-05T09:01:58+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6460061.html",
-      "title": "旅行照不好看？我开源了一个做杂志风格海报的Skill",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-09-06T04:31:30.943281+00:00",
-      "source_date": "2026-09-05T05:44:36+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/paul-clemence-skyscraper-crowns-landmarks-shanghai-guest-essay/",
-      "title": "保罗·克莱门斯 (Paul Clemence) 讲述摩天大楼的皇冠如何成为上海的地标",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-06T04:31:35.214684+00:00",
-      "source_date": "2026-09-05T20:45:18+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.nngroup.com/articles/ai-work-study-guide/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "title": "使用人工智能进行用户体验工作：学习指南",
-      "source": "Nielsen Norman Group",
-      "language": "en",
-      "published_at": "2026-09-06T04:31:45.507730+00:00",
-      "source_date": "2026-09-04T17:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1184574/doutor-leite-lopes-state-airport-bacco-arquitetos-associados",
-      "title": "Doutor Leite Lopes 州立机场 / Bacco Arquitetos Associados",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-09-06T04:31:48.251567+00:00",
-      "source_date": "2026-09-04T17:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1184611/yarumos-gong-yu-tropico-arquitectura",
-      "title": "Yarumos 公寓 / Trópico Arquitectura",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-09-06T04:31:48.595021+00:00",
-      "source_date": "2026-09-05T16:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1184456/ocean-zhu-zhai-biazus-arquitetura",
-      "title": "海洋住宅 / Biazus Arquitetura",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-09-06T04:31:50.299387+00:00",
-      "source_date": "2026-09-05T13:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1184370/archdaily-next-practices-awards-2026-meet-the-jury",
-      "title": "2026 年 ArchDaily 下一步实践奖：与评审团会面",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-09-06T04:31:52.499666+00:00",
-      "source_date": "2026-09-04T08:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6460067.html",
-      "title": "600亿拿下Cursor后，马斯克的第一份答卷来了",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-09-06T04:31:52.499706+00:00",
-      "source_date": "2026-09-05T05:46:31+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1184393/archdaily-2026wei-lai-shi-jian-jiang-ping-wei-zhen-rong",
-      "title": "ArchDaily 2026未来实践奖：评委阵容",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-09-06T04:31:52.499728+00:00",
-      "source_date": "2026-09-04T08:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/art/spok-brillor-geometry-tennis-court-felipe-pantone-casa-axis/",
-      "title": "spok 将网球的几何形状弯曲成 felipe pantone casa 轴上的光学环",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-06T04:31:53.527829+00:00",
-      "source_date": "2026-09-04T16:22:16+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1184559/210-south-12th-da-lou-rshp",
-      "title": "210 South 12th 大楼 / RSHP",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-09-06T04:31:53.624768+00:00",
-      "source_date": "2026-09-04T12:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/voids-vertical-space-traditional-japanese-machiya-compact-site-tokyo-takumi-wakui-riho-wakui-architects-house-kagurazaka/",
-      "title": "空隙和垂直空间在东京紧凑的场地上重新诠释了传统的日本町屋",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-05T04:20:37.222421+00:00",
-      "source_date": "2026-09-04T18:10:39+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/art/daniel-arsham-the-balvenie-dawn-of-our-spirit-1931-collection-frieze-seoul/",
-      "title": "丹尼尔·阿沙姆 (Daniel Arsham) 在首尔弗里兹弗里兹艺术博览会上为百富 (balvenie) 打造动人雕塑",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-05T04:20:38.535709+00:00",
-      "source_date": "2026-09-04T11:43:15+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1030853/pracownia-workshop-acos-a-collection-of-stories",
-      "title": "Pracownia - 工作坊 / ACOS（故事集）",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-09-05T04:20:40.352551+00:00",
-      "source_date": "2026-09-04T10:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/temporary-timber-pavilion-cedar-cypress-reclaimed-clt-japan-forest-festival-onodatesho-yano-aoyama/",
-      "title": "日本森林节临时木材展馆使用雪松、柏树和回收的 CLT",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-05T04:20:42.325563+00:00",
-      "source_date": "2026-09-05T02:10:29+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/design/playful-covers-bio-based-pla-conventional-light-switch-kovr-studio/",
-      "title": "由生物基 PLA+ 制成的俏皮外壳重新思考传统的电灯开关",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-05T04:20:44.529125+00:00",
-      "source_date": "2026-09-04T14:15:35+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/design/japanese-market-nordic-scandinavian-aesthetics-interview/",
-      "title": "为什么进入日本设计市场需要的不仅仅是输出北欧美学",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-05T04:20:44.901776+00:00",
-      "source_date": "2026-09-04T08:30:11+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6459785.html",
-      "title": "豆包Agent最系统手把手教程，从入门到精通（附完整PDF）",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-09-05T04:20:44.901817+00:00",
-      "source_date": "2026-09-05T01:56:25+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1184537/udl-thesis-publication-seminar-2026",
-      "title": "UDL论文发表研讨会2026",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-09-05T04:20:47.036596+00:00",
-      "source_date": "2026-09-04T09:10:00+00:00",
       "full_text": true
     }
   ]
