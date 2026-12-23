@@ -2,6 +2,186 @@
   "retention_days": 180,
   "articles": [
     {
+      "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+      "title": "Designing AI Recommendations Users Can Own",
+      "source": "Smashing Magazine",
+      "language": "en",
+      "published_at": "2026-12-23T05:57:56.681451+00:00",
+      "source_date": "2026-12-22T13:00:00+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/22/adidas-futurecools-3d-printed-sneaker-puts-airflow-on-display/?utm_source=rss&utm_medium=rss&utm_campaign=adidas-futurecools-3d-printed-sneaker-puts-airflow-on-display",
+      "title": "adidas Futurecool’s 3D-Printed Sneaker Puts Airflow on Display",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-23T05:59:52.708208+00:00",
+      "source_date": "2026-12-22T17:20:40+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/22/emergency-stop-iphone-case-has-factory-style-without-losing-magsafe/?utm_source=rss&utm_medium=rss&utm_campaign=emergency-stop-iphone-case-has-factory-style-without-losing-magsafe",
+      "title": "Emergency Stop iPhone Case Has Factory Style Without Losing MagSafe",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-23T06:01:48.676911+00:00",
+      "source_date": "2026-12-22T22:30:56+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://uxplanet.org/opus-5-6-for-ui-design-36c8bbf8a13b?source=rss----819cc2aaeee0---4",
+      "title": "Opus 5.6 for UI Design",
+      "source": "UX Planet",
+      "language": "en",
+      "published_at": "2026-12-23T06:02:27.105412+00:00",
+      "source_date": "2026-12-22T16:44:26+00:00",
+      "full_text": false
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/22/blueair-cooldrift-air-circulation-fan-review-a-bedside-fan-you-can-barely-hear/?utm_source=rss&utm_medium=rss&utm_campaign=blueair-cooldrift-air-circulation-fan-review-a-bedside-fan-you-can-barely-hear",
+      "title": "Blueair CoolDrift™ Air Circulation Fan Review: A Bedside Fan You Can Barely Hear",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-23T06:06:19.187817+00:00",
+      "source_date": "2026-12-23T02:45:56+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4",
+      "title": "Ego, not AI, will be the downfall of the designer",
+      "source": "UX Collective",
+      "language": "en",
+      "published_at": "2026-12-23T06:06:57.816908+00:00",
+      "source_date": "2026-12-21T22:00:53+00:00",
+      "full_text": false
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6515236.html",
+      "title": "AI实战分享：带着运营做价格大盘工具",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-23T06:06:57.816952+00:00",
+      "source_date": "2026-12-23T03:16:05+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6515232.html",
+      "title": "AI 视频的下一场竞争，可能发生在模型之外",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-23T06:06:57.816971+00:00",
+      "source_date": "2026-12-23T03:13:07+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6515230.html",
+      "title": "一文讲透多 Agent 通信机制，建议收藏！",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-23T06:06:57.816989+00:00",
+      "source_date": "2026-12-23T03:12:37+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/22/someone-turned-dailyobjects-wireless-charger-into-a-pair-of-concept-tws-earbuds/?utm_source=rss&utm_medium=rss&utm_campaign=someone-turned-dailyobjects-wireless-charger-into-a-pair-of-concept-tws-earbuds",
+      "title": "Someone turned DailyObjects’ wireless charger into a pair of concept TWS earbuds",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-23T06:08:53.543624+00:00",
+      "source_date": "2026-12-22T21:30:05+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6515242.html",
+      "title": "Claude 5.6发布：单任务成本压到前代一成，最严模型研发限制同步上线",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-23T06:08:53.543661+00:00",
+      "source_date": "2026-12-23T03:19:47+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.fastcompany.com/91653755/5-design-lessons-from-the-kitchen-drawer?utm_source=postup&utm_medium=email&utm_campaign=design&position=1&partner=newsletter&campaign_date=12232026",
+      "title": "5 design lessons from the kitchen drawer",
+      "source": "Fast Company Design",
+      "language": "en",
+      "published_at": "2026-12-23T06:09:32.133370+00:00",
+      "source_date": "2026-12-21T13:00:00+00:00",
+      "full_text": false
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6515254.html",
+      "title": "不止 Sora，2026年这10款热门AI产品悄然退场",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-23T06:09:32.133412+00:00",
+      "source_date": "2026-12-23T03:26:25+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6515238.html",
+      "title": "YC 合伙人：写代码变便宜后，硅谷最稀缺的东西已经变了",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-23T06:09:32.133431+00:00",
+      "source_date": "2026-12-23T03:13:19+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/22/lgs-new-16-inch-gram-pro-finally-weighs-less-than-a-kilogram/?utm_source=rss&utm_medium=rss&utm_campaign=lgs-new-16-inch-gram-pro-finally-weighs-less-than-a-kilogram",
+      "title": "LG’s new 16-inch Gram Pro finally weighs less than a kilogram",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-23T06:10:49.991142+00:00",
+      "source_date": "2026-12-22T19:20:10+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@thazinwinn21/%E1%80%85%E1%80%80%E1%80%AC%E1%80%B8%E1%80%9C%E1%80%AF%E1%80%B6%E1%80%B8%E1%80%A1%E1%80%94%E1%80%8A%E1%80%BA%E1%80%B8%E1%80%84%E1%80%9A%E1%80%BA%E1%80%94%E1%80%B2%E1%80%B7-%E1%80%9A%E1%80%AF%E1%80%B6%E1%80%80%E1%80%BC%E1%80%8A%E1%80%BA%E1%80%99%E1%80%BE%E1%80%AF%E1%80%80%E1%80%AD%E1%80%AF-%E1%80%90%E1%80%8A%E1%80%BA%E1%80%86%E1%80%B1%E1%80%AC%E1%80%80%E1%80%BA%E1%80%94%E1%80%AD%E1%80%AF%E1%80%84%E1%80%BA%E1%80%99%E1%80%9C%E1%80%AC%E1%80%B8-microcopy-in-product-design-2ec6b74bebfa?source=rss------user_experience-5",
+      "title": "စကားလုံးအနည်းငယ်နဲ့ ယုံကြည်မှုကို တည်ဆောက်နိုင်မလား? .. Microcopy in Product Design",
+      "source": "Medium · User Experience",
+      "language": "en",
+      "published_at": "2026-12-23T06:14:03.057280+00:00",
+      "source_date": "2026-12-23T04:57:47+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/22/mofusand-x-casetify-gives-your-phone-a-fluffy-cat-to-hold/?utm_source=rss&utm_medium=rss&utm_campaign=mofusand-x-casetify-gives-your-phone-a-fluffy-cat-to-hold",
+      "title": "mofusand x CASETiFY Gives Your Phone a Fluffy Cat to Hold",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-23T06:15:39.556818+00:00",
+      "source_date": "2026-12-22T15:20:38+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/share/6515246.html",
+      "title": "复盘2026：去年没做成的业务，为什么今年有机会能拿结果",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-23T06:15:39.556853+00:00",
+      "source_date": "2026-12-23T03:21:03+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6515222.html",
+      "title": "WorkBuddy上线Hy4.1 flash，实测爽歪歪",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-23T06:15:39.556872+00:00",
+      "source_date": "2026-12-23T03:07:44+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@hemang_97390/two-years-200-families-and-11-who-agreed-to-boil-their-water-aff2f5efacff?source=rss------product_design-5",
+      "title": "Two years, 200 families, and 11 who agreed to boil their water",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-12-23T06:16:37.633112+00:00",
+      "source_date": "2026-12-23T05:34:11+00:00",
+      "full_text": true
+    },
+    {
       "url": "https://medium.com/@careernote/decision-led-ux-research-the-45-minute-interview-25-prompts-and-usability-tests-scored-with-seq-149fd13f65c4?source=rss------product_design-5",
       "title": "以决策为主导的用户体验研究：45 分钟的访谈、25 条提示以及使用 SEQ 进行评分的可用性测试……",
       "source": "Medium · Product Design",
@@ -17819,186 +17999,6 @@
       "language": "zh",
       "published_at": "2026-09-09T04:35:44.873112+00:00",
       "source_date": "2026-09-08T03:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6462102.html",
-      "title": "OpenMAIC：开源自清华的课件 Agent",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-09-09T04:35:44.873150+00:00",
-      "source_date": "2026-09-09T02:51:53+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6461835.html",
-      "title": "消费格式差异：同一份契约的四角色消费格式",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-09-09T04:35:44.873177+00:00",
-      "source_date": "2026-09-09T01:23:09+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1184667/madrid-region-and-the-city-of-leganes-launch-an-open-call-urban-design-contest-for-the-new-puerta-de-madrid-sustainable-district-in-leganes-madrid",
-      "title": "马德里地区和莱加内斯市为莱加内斯（马德里）新的“马德里门”可持续发展区启动公开征集城市设计竞赛",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-09-09T04:35:49.676243+00:00",
-      "source_date": "2026-09-07T09:20:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://medium.com/@mikekuniavsky/ai-first-design-semantic-direct-manipulation-f373d256f33e?source=rss------product_design-5",
-      "title": "人工智能优先设计：语义直接操作",
-      "source": "Medium · Product Design",
-      "language": "en",
-      "published_at": "2026-09-09T04:35:57.385533+00:00",
-      "source_date": "2026-09-08T21:17:08+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/triangular-timber-structure-tsukumo-kiln-ceramic-studio-kobe-japan-dept-oaaa/",
-      "title": "三角形木结构包围了日本神户的津云窑陶瓷工作室",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-08T04:29:11.159083+00:00",
-      "source_date": "2026-09-07T20:35:58+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/design/xbox-controller-furniture-ikea-yxstaby-collection-gaming/",
-      "title": "Xbox 控制器形状成为宜家 YXSTABY 九件套系列中的家具",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-08T04:29:14.569603+00:00",
-      "source_date": "2026-09-07T18:10:07+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/zhichang/6461101.html",
-      "title": "医美机构四类运营岗位的重视逻辑与背后思考",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-09-08T04:29:14.569653+00:00",
-      "source_date": "2026-09-08T01:07:32+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/technology/tangent-porsche-911-chicago-urban-safari-car/",
-      "title": "tangent 将保时捷 911 升起三英寸，打造芝加哥建造的城市游猎之旅",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-08T04:29:17.461624+00:00",
-      "source_date": "2026-09-08T02:10:52+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/refuge-prototype-cabins-keep-redefining-how-we-live/",
-      "title": "从避难所到原型：为什么小屋不断重新定义我们的生活方式",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-08T04:29:20.477647+00:00",
-      "source_date": "2026-09-07T16:38:45+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/life-housing-possible-33-projects-answers-book-edition-detail-laura-traub-interview/",
-      "title": "住房应该让什么样的生活成为可能？ 33个项目提供答案",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-08T04:29:34.990211+00:00",
-      "source_date": "2026-09-07T10:50:09+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/technology/purple-fabric-sunlight-heat-cool-sun-research-zhengzhou-university-adelaide/",
-      "title": "紫色面料反射阳光并释放热量，在阳光下保持凉爽",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-08T04:29:37.260351+00:00",
-      "source_date": "2026-09-07T07:45:11+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1184665/se-cai-jian-zhu",
-      "title": "色彩建筑",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-09-08T04:29:37.260395+00:00",
-      "source_date": "2026-09-07T09:15:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1184649/call-for-papers-dearq-50-architectures-that-linger",
-      "title": "Dearq 50 征文：挥之不去的架构",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-09-08T04:29:39.273969+00:00",
-      "source_date": "2026-09-07T09:05:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/pmd/6461254.html",
-      "title": "深度：产品经理要守住产品边界！为什么会这么难？",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-09-08T04:29:39.274046+00:00",
-      "source_date": "2026-09-08T01:09:34+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1184663/chromatic-architecture",
-      "title": "色彩架构",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-09-08T04:29:41.394219+00:00",
-      "source_date": "2026-09-07T09:15:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1184595/la-pa-li-nong-zhu-zhai-gai-zao-estudio-piloti-arquitetura",
-      "title": "拉帕里弄住宅改造 / Estudio Piloti Arquitetura",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-09-08T04:29:41.394266+00:00",
-      "source_date": "2026-09-07T17:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6461461.html",
-      "title": "我帮着做 AI 原生组织那家公司要死了……",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-09-08T04:29:41.394293+00:00",
-      "source_date": "2026-09-08T02:24:57+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ucd/6461000.html",
-      "title": "多模态交互·下篇——面向 AI 的多模态反馈设计指南",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-09-08T04:29:41.394320+00:00",
-      "source_date": "2026-09-08T00:51:58+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6460986.html",
-      "title": "生成速度跑赢播放速度，AI内容为何死磕“实时”门槛？",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-09-08T04:29:41.394342+00:00",
-      "source_date": "2026-09-08T02:47:17+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1184597/floresta-apartment-vaga-arquitetura",
-      "title": "弗洛雷斯塔公寓 / VACANCY Architecture",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-09-08T04:29:47.554973+00:00",
-      "source_date": "2026-09-06T15:00:00+00:00",
       "full_text": true
     }
   ]
