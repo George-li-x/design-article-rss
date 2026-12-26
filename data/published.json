@@ -2,6 +2,186 @@
   "retention_days": 180,
   "articles": [
     {
+      "url": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "title": "2026 年十大用户体验视频",
+      "source": "Nielsen Norman Group",
+      "language": "en",
+      "published_at": "2026-12-26T05:45:00.007396+00:00",
+      "source_date": "2026-12-25T18:00:00+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@darkpiodos/designing-trust-at-scale-a-ui-ux-case-study-for-aurabuilt-commercial-construction-a66092277fd6?source=rss------product_design-5",
+      "title": "大规模设计信任：AuraBuilt 商业建筑的 UI/UX 案例研究",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-12-26T05:47:14.781793+00:00",
+      "source_date": "2026-12-26T02:41:01+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/25/m5stacks-latest-cardputer-packs-linux-a-camera-and-46-tiny-keys/?utm_source=rss&utm_medium=rss&utm_campaign=m5stacks-latest-cardputer-packs-linux-a-camera-and-46-tiny-keys",
+      "title": "M5Stack’s latest Cardputer packs Linux, a camera, and 46 tiny keys",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-26T05:48:31.760396+00:00",
+      "source_date": "2026-12-25T23:30:26+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6517390.html",
+      "title": "你学的 AI，为啥都是碎片、串不起来？",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-26T05:48:31.760433+00:00",
+      "source_date": "2026-12-26T03:27:55+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6517552.html",
+      "title": "产品经理上手AI Coding最该掌握的上下文、工具与规范",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-26T05:48:31.760451+00:00",
+      "source_date": "2026-12-26T03:59:58+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/25/the-nothing-phone-4c-looks-like-another-budget-phone-in-a-very-crowded-family/?utm_source=rss&utm_medium=rss&utm_campaign=the-nothing-phone-4c-looks-like-another-budget-phone-in-a-very-crowded-family",
+      "title": "The Nothing Phone 4c looks like another budget phone in a very crowded family",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-26T05:49:48.643087+00:00",
+      "source_date": "2026-12-25T20:15:29+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6517369.html",
+      "title": "又一家70亿美金独角兽！给AI做搜索，一门被低估的超级生意",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-26T05:49:48.643129+00:00",
+      "source_date": "2026-12-26T03:29:54+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://uxplanet.org/i-tested-opus-5-6-at-every-effort-level-for-ui-design-a59e602f76a4?source=rss----819cc2aaeee0---4",
+      "title": "I Tested Opus 5.6 at Every Effort Level for UI Design",
+      "source": "UX Planet",
+      "language": "en",
+      "published_at": "2026-12-26T05:50:27.404866+00:00",
+      "source_date": "2026-12-25T16:51:58+00:00",
+      "full_text": false
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/25/santas-eyes-tell-time-in-a-watch-with-a-hidden-snowfall/?utm_source=rss&utm_medium=rss&utm_campaign=santas-eyes-tell-time-in-a-watch-with-a-hidden-snowfall",
+      "title": "Santa’s Eyes Tell Time in a Watch With a Hidden Snowfall",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-26T05:52:23.118295+00:00",
+      "source_date": "2026-12-25T21:45:46+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6517366.html",
+      "title": "AI能救VR头显吗？",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-26T05:52:23.118328+00:00",
+      "source_date": "2026-12-26T03:23:23+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/share/6517392.html",
+      "title": "营销教父科特勒：89岁的7条思考，重新回答什么是“品牌和营销”",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-26T05:52:23.118346+00:00",
+      "source_date": "2026-12-26T03:22:25+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6517371.html",
+      "title": "如果我是老师，我会这样用 AI 做 互动 PPT，附提示词。",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-26T05:52:23.118362+00:00",
+      "source_date": "2026-12-26T03:07:30+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/ai/6517361.html",
+      "title": "AI做的工具3天就吃灰？我用128枚勋章和1张心愿券，让用户天天追着打开",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-26T05:52:23.118379+00:00",
+      "source_date": "2026-12-26T02:55:58+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.woshipm.com/share/6517386.html",
+      "title": "张一鸣，真能“睡大觉”吗？",
+      "source": "人人都是产品经理",
+      "language": "zh",
+      "published_at": "2026-12-26T05:52:23.118393+00:00",
+      "source_date": "2026-12-26T03:27:34+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.fastcompany.com/91653755/5-design-lessons-from-the-kitchen-drawer?utm_source=postup&utm_medium=email&utm_campaign=design&position=1&partner=newsletter&campaign_date=12262026",
+      "title": "5 design lessons from the kitchen drawer",
+      "source": "Fast Company Design",
+      "language": "en",
+      "published_at": "2026-12-26T05:53:01.363435+00:00",
+      "source_date": "2026-12-21T13:00:00+00:00",
+      "full_text": false
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/25/seikos-transformers-watch-puts-autobots-and-decepticons-on-the-same-dial/?utm_source=rss&utm_medium=rss&utm_campaign=seikos-transformers-watch-puts-autobots-and-decepticons-on-the-same-dial",
+      "title": "Seiko’s Transformers watch puts Autobots and Decepticons on the same dial",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-26T05:54:18.569225+00:00",
+      "source_date": "2026-12-25T18:20:24+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.yankodesign.com/2026/12/25/you-can-finally-have-a-nearly-seven-foot-snorlax-rug-on-your-floor/?utm_source=rss&utm_medium=rss&utm_campaign=you-can-finally-have-a-nearly-seven-foot-snorlax-rug-on-your-floor",
+      "title": "You can finally have a nearly seven-foot Snorlax rug on your floor",
+      "source": "Yanko Design",
+      "language": "en",
+      "published_at": "2026-12-26T05:55:54.819249+00:00",
+      "source_date": "2026-12-25T14:20:28+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@foslinden/same-230-c-setting-39-5-c-peak-gap-lab-thermocouple-logs-on-12l-16l-30l-air-fryer-ovens-0da125eda3d3?source=rss------product_design-5",
+      "title": "Same 230°C Setting, 39.5°C Peak Gap: Lab Thermocouple Logs on 12L, 16L & 30L Air Fryer Ovens",
+      "source": "Medium · Product Design",
+      "language": "en",
+      "published_at": "2026-12-26T05:56:52.865416+00:00",
+      "source_date": "2026-12-26T04:59:56+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://medium.com/@yuriishchokin/a-good-product-page-helps-people-decide-not-just-buy-b3bae80464e5?source=rss------user_experience-5",
+      "title": "A good product page helps people decide, not just buy",
+      "source": "Medium · User Experience",
+      "language": "en",
+      "published_at": "2026-12-26T05:57:31.168179+00:00",
+      "source_date": "2026-12-25T19:12:11+00:00",
+      "full_text": true
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "source": "The Verge Design",
+      "language": "en",
+      "published_at": "2026-12-26T05:58:09.861746+00:00",
+      "source_date": "2026-12-24T11:37:36+00:00",
+      "full_text": true
+    },
+    {
       "url": "https://medium.com/@darkpiodos/designing-zero-downtime-clarity-a-ui-ux-case-study-for-machina-ph-2d5da822da54?source=rss------product_design-5",
       "title": "设计零停机清晰度：Machina PH 的 UI/UX 案例研究",
       "source": "Medium · Product Design",
@@ -17819,186 +17999,6 @@
       "language": "en",
       "published_at": "2026-09-14T04:49:41.737558+00:00",
       "source_date": "2026-09-12T02:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1184939/cuo-ceng-zhu-zhai-shi-jian-zhu-she-ji-yu-yan-jiu-shi",
-      "title": "错层住宅 / 十一建筑设计与研究室",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-09-14T04:49:41.737603+00:00",
-      "source_date": "2026-09-14T00:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1184983/house-above-the-trees-wallflower-architecture-plus-design",
-      "title": "House Above The Trees / Wallflower Architecture + Design",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-09-14T04:49:43.298697+00:00",
-      "source_date": "2026-09-12T21:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.nngroup.com/articles/test-earlier-with-ai/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "title": "Test Complex Interactions Earlier with AI Prototyping",
-      "source": "Nielsen Norman Group",
-      "language": "en",
-      "published_at": "2026-09-12T04:28:53.900564+00:00",
-      "source_date": "2026-09-11T17:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/design/philippe-starck-designeuropa-lifetime-award-interview/",
-      "title": "‘less materiality means more humanity’: philippe starck on the designeuropa lifetime award",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-12T04:28:57.781047+00:00",
-      "source_date": "2026-09-11T10:00:33+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/art/dubai-gallery-open-white-exhibition-halls-concealed-brick-toned-museum-room-gary-tatintsian-mast/",
-      "title": "dubai gallery pairs open white exhibition halls with a concealed, brick-toned museum room",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-12T04:28:58.724225+00:00",
-      "source_date": "2026-09-11T20:35:57+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/readers/3d-printing-ai-reused-objects-bathing-prototype-year-2050-sustainable-decadence-v2-0-ross-stevens/",
-      "title": "3D printing, AI and reused objects form a bathing prototype for year 2050",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-12T04:28:59.798795+00:00",
-      "source_date": "2026-09-11T16:15:57+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/compact-forest-cabin-wiki-world-red-wooden-submarine-china/",
-      "title": "compact forest cabin by wiki world takes shape as a red wooden submarine",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-12T04:29:00.895892+00:00",
-      "source_date": "2026-09-11T08:45:40+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/art/tom-sachs-handmade-31-rue-cambon-plywood-chanel-couture-flagship-new-york/",
-      "title": "inside tom sachs’ handmade ’31 rue cambon’, plywood becomes chanel couture",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-12T04:29:01.828573+00:00",
-      "source_date": "2026-09-11T06:15:04+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://smashingmagazine.com/2026/09/building-ux-roi-case-survives-boardroom/",
-      "title": "Building A UX ROI Case That Survives The Boardroom",
-      "source": "Smashing Magazine",
-      "language": "en",
-      "published_at": "2026-09-12T04:29:05.555155+00:00",
-      "source_date": "2026-09-11T13:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/design/m2ft-architects-woodland-branches-modular-biodiversity-pavilion-italy/",
-      "title": "m²ft architects stacks woodland branches into modular biodiversity pavilion in italy",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-12T04:29:06.592269+00:00",
-      "source_date": "2026-09-12T02:10:05+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/kosmos-architects-mallorcan-townhouse-old-materials-new-roles-blanca-gardelegui/",
-      "title": "KOSMOS transforms mallorcan townhouse by giving old materials new roles",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-12T04:29:07.482298+00:00",
-      "source_date": "2026-09-11T09:30:17+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1184920/mad-reveals-design-to-transform-1923-warehouse-into-danshuis-in-rotterdam",
-      "title": "MAD Reveals Design to Transform 1923 Warehouse Into Danshuis in Rotterdam",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-09-12T04:29:08.718041+00:00",
-      "source_date": "2026-09-11T06:30:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.designboom.com/architecture/cabina-curiosidad-timber-nests-eucalyptus-roof-ecuador-cholan/",
-      "title": "la cabina de la curiosidad suspends timber ‘nests’ beneath eucalyptus roof in ecuador",
-      "source": "designboom",
-      "language": "en",
-      "published_at": "2026-09-12T04:29:09.540137+00:00",
-      "source_date": "2026-09-11T18:10:39+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6463407.html",
-      "title": "抖音即将“上架”AI应用，大厂抢滩下一代分发入口",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-09-12T04:29:09.540186+00:00",
-      "source_date": "2026-09-11T06:59:06+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://uxdesign.cc/8-voice-aiux-patterns-81324c8feaa0?source=rss----138adf9c44c---4",
-      "title": "8 voice AIUX patterns",
-      "source": "UX Collective",
-      "language": "en",
-      "published_at": "2026-09-12T04:29:10.239605+00:00",
-      "source_date": "2026-09-10T22:40:55+00:00",
-      "full_text": false
-    },
-    {
-      "url": "https://uxdesign.cc/five-eras-of-ux-design-and-the-lessons-to-keep-in-the-ai-era-d76a548747a9?source=rss----138adf9c44c---4",
-      "title": "Five eras of UX design and the lessons to keep in the AI era",
-      "source": "UX Collective",
-      "language": "en",
-      "published_at": "2026-09-12T04:29:11.030453+00:00",
-      "source_date": "2026-09-10T22:38:12+00:00",
-      "full_text": false
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6463492.html",
-      "title": "“美国版豆包”又更新了",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-09-12T04:29:11.030505+00:00",
-      "source_date": "2026-09-11T08:08:47+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.woshipm.com/ai/6463289.html",
-      "title": "广告投放这件事，正在变成一条AI流水线",
-      "source": "人人都是产品经理",
-      "language": "zh",
-      "published_at": "2026-09-12T04:29:11.030536+00:00",
-      "source_date": "2026-09-11T07:16:04+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.cn/zh/1184950/pc-inhouse-arcieri-arquitectura",
-      "title": "PC Inhouse / Arcieri Arquitectura",
-      "source": "ArchDaily 中文",
-      "language": "zh",
-      "published_at": "2026-09-12T04:29:11.583176+00:00",
-      "source_date": "2026-09-11T19:00:00+00:00",
-      "full_text": true
-    },
-    {
-      "url": "https://www.archdaily.com/1184927/buenos-aires-architecture-biennial-celebrates-40-years-with-a-free-program-under-the-theme-of-inhabiting",
-      "title": "Buenos Aires Architecture Biennial Celebrates 40 Years With a Free Program Under the Theme of Inhabiting",
-      "source": "ArchDaily",
-      "language": "en",
-      "published_at": "2026-09-12T04:29:14.467003+00:00",
-      "source_date": "2026-09-11T05:30:00+00:00",
       "full_text": true
     }
   ]
